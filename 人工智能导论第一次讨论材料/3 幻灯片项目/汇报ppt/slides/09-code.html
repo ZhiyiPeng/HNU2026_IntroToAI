@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>核心代码实现</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+</head>
+<body>
+  <div class="slide">
+    <div class="slide-content">
+      <h2 class="page-title animate-slideInUp">核心代码实现</h2>
+      <div class="two-column" style="margin-top: clamp(12px, 1.5vw, 24px);">
+        <div class="code-block animate-slideInLeft delay-1" style="font-size: clamp(9px, 0.8vw, 13px);">
+          <div class="code-header">
+            <div class="dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="title">astar.py</span>
+          </div>
+          <div class="code-content">
+            <pre><span class="code-keyword">def</span> <span class="code-function">astar_trace</span>(start: str, goal: str, graph: dict):
+    <span class="code-comment"># 初始化</span>
+    root = SearchNode(<span class="code-number">0</span>, start, <span class="code-keyword">None</span>, <span class="code-number">0.0</span>, 
+                      heuristic(start, goal), ...)
+    frontier = [(root.f, root.g, root.node_id)]
+    
+    <span class="code-keyword">while</span> frontier:
+        <span class="code-comment"># 取出最小f值节点</span>
+        _, _, cur_id = heapq.heappop(frontier)
+        cur = nodes[cur_id]
+        
+        <span class="code-keyword">if</span> cur.state == goal:
+            <span class="code-keyword">return</span> cur  <span class="code-comment"># 找到目标</span>
+        
+        <span class="code-comment"># 生成子节点</span>
+        <span class="code-keyword">for</span> nxt <span class="code-keyword">in</span> graph[cur.state]:
+            g2 = cur.g + graph[cur.state][nxt]
+            h2 = heuristic(nxt, goal)
+            child = SearchNode(..., g=g2, h=h2, f=g2+h2)
+            heapq.heappush(frontier, (child.f, ...))
+        
+        steps.append({<span class="code-string">"expanded"</span>: cur_id, 
+                      <span class="code-string">"generated"</span>: [...]})</pre>
+          </div>
+        </div>
+        <div class="card animate-slideInRight delay-2">
+          <h3 style="color: var(--secondary); margin-bottom: clamp(12px, 1.5vw, 24px);">关键步骤</h3>
+          <ol class="numbered-list" style="font-size: clamp(12px, 1.2vw, 18px);">
+            <li>初始化优先队列，加入起始节点</li>
+            <li>取出f值最小的节点</li>
+            <li>检查是否为目标状态</li>
+            <li>扩展节点，计算子节点g、h、f值</li>
+            <li>将子节点加入优先队列</li>
+            <li>重复直到找到目标</li>
+          </ol>
+          <div style="margin-top: clamp(12px, 1.5vw, 24px); padding: clamp(8px, 1vw, 16px); background: rgba(6, 182, 212, 0.1); border-radius: 8px; border-left: 3px solid var(--secondary);">
+            <p style="font-size: clamp(11px, 1.1vw, 16px); color: var(--text-secondary);">
+              <span class="highlight">时间复杂度：</span>O(b^d)<br>
+              <span class="highlight">空间复杂度：</span>O(b^d)<br>
+              其中b为分支因子，d为解深度
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

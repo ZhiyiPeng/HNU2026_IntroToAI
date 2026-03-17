@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>爱的五种语言</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .love-container {
+      width: 95%;
+      max-width: 1400px;
+    }
+    
+    .love-header {
+      text-align: center;
+      margin-bottom: clamp(25px, 3vw, 40px);
+    }
+    
+    .love-title {
+      font-size: clamp(28px, 3.5vw, 48px);
+      font-weight: 700;
+      color: var(--white);
+    }
+    
+    .love-subtitle {
+      font-size: clamp(14px, 1.5vw, 22px);
+      color: var(--secondary);
+      margin-top: clamp(8px, 1vw, 15px);
+    }
+    
+    .love-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: clamp(10px, 1.2vw, 18px);
+    }
+    
+    .love-card {
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: clamp(12px, 1.5vw, 24px);
+      padding: clamp(15px, 2vw, 35px);
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .love-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+    }
+    
+    .love-icon {
+      font-size: clamp(32px, 4vw, 60px);
+      margin-bottom: clamp(10px, 1.2vw, 18px);
+    }
+    
+    .love-name {
+      font-size: clamp(14px, 1.5vw, 22px);
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: clamp(8px, 1vw, 15px);
+    }
+    
+    .love-desc {
+      font-size: clamp(10px, 1.1vw, 16px);
+      color: var(--text-light);
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide">
+    <div class="love-container">
+      <div class="love-header">
+        <h1 class="love-title animate-fadeIn opacity-0">维护与长久经营</h1>
+        <p class="love-subtitle animate-fadeIn delay-1 opacity-0">爱的五种语言</p>
+      </div>
+      
+      <div class="love-grid">
+        <div class="love-card animate-slideInUp delay-2 opacity-0">
+          <div class="love-icon">💬</div>
+          <h3 class="love-name">肯定的言词</h3>
+          <p class="love-desc">赞美、鼓励<br>让对方感受到被认可</p>
+        </div>
+        
+        <div class="love-card animate-slideInUp delay-3 opacity-0">
+          <div class="love-icon">⏰</div>
+          <h3 class="love-name">精心的时刻</h3>
+          <p class="love-desc">专注、没有干扰的<br>共度时光</p>
+        </div>
+        
+        <div class="love-card animate-slideInUp delay-4 opacity-0">
+          <div class="love-icon">🎁</div>
+          <h3 class="love-name">赠送礼物</h3>
+          <p class="love-desc">价值不在于贵<br>而在于"你记得"</p>
+        </div>
+        
+        <div class="love-card animate-slideInUp delay-5 opacity-0">
+          <div class="love-icon">🤝</div>
+          <h3 class="love-name">服务的行动</h3>
+          <p class="love-desc">对方加班回来<br>帮TA点一份爱吃的宵夜</p>
+        </div>
+        
+        <div class="love-card animate-slideInUp delay-6 opacity-0">
+          <div class="love-icon">🤗</div>
+          <h3 class="love-name">身体接触</h3>
+          <p class="love-desc">牵手、拥抱等<br>非性行为的亲密</p>
+        </div>
+      </div>
+    </div>
+    <div class="page-indicator">11 / 15</div>
+  </div>
+</body>
+</html>

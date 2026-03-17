@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>爱的语言应用</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .apply-container {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100%;
+      text-align: center;
+      width: 85%;
+      max-width: 1000px;
+    }
+    
+    .apply-title {
+      font-size: clamp(28px, 3.5vw, 48px);
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: clamp(30px, 4vw, 50px);
+    }
+    
+    .apply-quote {
+      font-size: clamp(22px, 2.8vw, 44px);
+      color: var(--white);
+      line-height: 1.6;
+      font-weight: 300;
+      margin-bottom: clamp(30px, 4vw, 50px);
+    }
+    
+    .apply-highlight {
+      color: var(--secondary);
+      font-weight: 600;
+    }
+    
+    .apply-tip {
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: clamp(12px, 1.5vw, 24px);
+      padding: clamp(20px, 2.5vw, 40px);
+      max-width: 600px;
+    }
+    
+    .tip-icon {
+      font-size: clamp(28px, 3.5vw, 50px);
+      margin-bottom: clamp(10px, 1.5vw, 20px);
+    }
+    
+    .tip-text {
+      font-size: clamp(14px, 1.5vw, 24px);
+      color: var(--text-dark);
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide">
+    <div class="apply-container">
+      <h1 class="apply-title animate-fadeIn opacity-0">爱的语言应用</h1>
+      <p class="apply-quote animate-scaleIn delay-2 opacity-0">
+        找出你和伴侣的<span class="apply-highlight">"母语"</span>，<br>
+        用对方能听懂的方式去爱。
+      </p>
+      <div class="apply-tip animate-slideInUp delay-3 opacity-0">
+        <div class="tip-icon">🔑</div>
+        <p class="tip-text">了解对方最需要哪种爱的表达方式，<br>用TA的语言去表达你的爱。</p>
+      </div>
+    </div>
+    <div class="page-indicator">12 / 15</div>
+  </div>
+</body>
+</html>

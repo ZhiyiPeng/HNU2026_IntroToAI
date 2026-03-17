@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>自我认知 SWOT分析</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .swot-container {
+      width: 90%;
+      max-width: 1100px;
+    }
+    
+    .swot-header {
+      text-align: center;
+      margin-bottom: clamp(25px, 3vw, 40px);
+    }
+    
+    .swot-title {
+      font-size: clamp(28px, 3.5vw, 48px);
+      font-weight: 700;
+      color: var(--white);
+    }
+    
+    .swot-subtitle {
+      font-size: clamp(16px, 1.8vw, 26px);
+      color: var(--secondary);
+      margin-top: clamp(8px, 1vw, 15px);
+    }
+    
+    .swot-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-rows: repeat(2, 1fr);
+      gap: clamp(12px, 1.5vw, 20px);
+    }
+    
+    .swot-card {
+      padding: clamp(18px, 2.5vw, 40px);
+      border-radius: clamp(12px, 1.5vw, 24px);
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+    
+    .swot-card:hover {
+      transform: translateY(-5px);
+    }
+    
+    .swot-s { background: linear-gradient(135deg, rgba(34, 197, 94, 0.4) 0%, rgba(34, 197, 94, 0.2) 100%); border: 2px solid rgba(34, 197, 94, 0.5); }
+    .swot-w { background: linear-gradient(135deg, rgba(239, 68, 68, 0.4) 0%, rgba(239, 68, 68, 0.2) 100%); border: 2px solid rgba(239, 68, 68, 0.5); }
+    .swot-o { background: linear-gradient(135deg, rgba(59, 130, 246, 0.4) 0%, rgba(59, 130, 246, 0.2) 100%); border: 2px solid rgba(59, 130, 246, 0.5); }
+    .swot-t { background: linear-gradient(135deg, rgba(249, 115, 22, 0.4) 0%, rgba(249, 115, 22, 0.2) 100%); border: 2px solid rgba(249, 115, 22, 0.5); }
+    
+    .swot-icon {
+      font-size: clamp(28px, 3.5vw, 50px);
+      margin-bottom: clamp(8px, 1vw, 15px);
+    }
+    
+    .swot-label {
+      font-size: clamp(12px, 1.3vw, 20px);
+      color: rgba(255, 255, 255, 0.7);
+      margin-bottom: clamp(5px, 0.8vw, 10px);
+    }
+    
+    .swot-name {
+      font-size: clamp(18px, 2.2vw, 32px);
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: clamp(10px, 1.2vw, 18px);
+    }
+    
+    .swot-desc {
+      font-size: clamp(11px, 1.2vw, 18px);
+      color: rgba(255, 255, 255, 0.9);
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide">
+    <div class="swot-container">
+      <div class="swot-header">
+        <h1 class="swot-title animate-fadeIn opacity-0">准备阶段：成为更好的自己</h1>
+        <p class="swot-subtitle animate-fadeIn delay-1 opacity-0">自我认知（SWOT分析）</p>
+      </div>
+      
+      <div class="swot-grid">
+        <div class="swot-card swot-s animate-scaleIn delay-2 opacity-0">
+          <div class="swot-icon">💪</div>
+          <div class="swot-label">Strengths</div>
+          <h3 class="swot-name">优势</h3>
+          <p class="swot-desc">你能提供什么情绪价值？<br>如：幽默、理性、支持性</p>
+        </div>
+        
+        <div class="swot-card swot-w animate-scaleIn delay-3 opacity-0">
+          <div class="swot-icon">🎯</div>
+          <div class="swot-label">Weaknesses</div>
+          <h3 class="swot-name">劣势</h3>
+          <p class="swot-desc">你的哪些性格缺陷容易破坏关系？<br>如：敏感多疑、回避沟通</p>
+        </div>
+        
+        <div class="swot-card swot-o animate-scaleIn delay-4 opacity-0">
+          <div class="swot-icon">🌟</div>
+          <div class="swot-label">Opportunities</div>
+          <h3 class="swot-name">机会</h3>
+          <p class="swot-desc">你目前的社交圈是否支持你<br>遇到合适的人？</p>
+        </div>
+        
+        <div class="swot-card swot-t animate-scaleIn delay-5 opacity-0">
+          <div class="swot-icon">⚠️</div>
+          <div class="swot-label">Threats</div>
+          <h3 class="swot-name">威胁</h3>
+          <p class="swot-desc">过去的情伤是否成为了<br>你的负担？</p>
+        </div>
+      </div>
+    </div>
+    <div class="page-indicator">5 / 15</div>
+  </div>
+</body>
+</html>

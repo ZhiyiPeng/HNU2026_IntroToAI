@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>结语</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .conclusion-container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: calc(100% - 60px);
+            padding: 60px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+        }
+        .main-quote {
+            font-size: clamp(32px, 4vw, 56px);
+            color: white;
+            text-align: center;
+            line-height: 1.6;
+            margin-bottom: 40px;
+            animation: fadeIn 0.8s ease-out;
+            font-weight: bold;
+        }
+        .sub-quote {
+            font-size: clamp(20px, 2.5vw, 32px);
+            color: rgba(255,255,255,0.9);
+            text-align: center;
+            max-width: 800px;
+            animation: fadeIn 0.8s ease-out 0.4s both;
+            line-height: 1.8;
+        }
+        .heart-decoration {
+            font-size: clamp(40px, 5vw, 80px);
+            margin-bottom: 30px;
+            animation: scaleIn 0.6s ease-out;
+        }
+        .final-tip {
+            background: rgba(255,255,255,0.2);
+            padding: 20px 40px;
+            border-radius: 50px;
+            margin-top: 40px;
+            animation: fadeIn 0.8s ease-out 0.8s both;
+        }
+        .final-tip p {
+            font-size: clamp(16px, 1.8vw, 22px);
+            color: white;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <div class="conclusion-container">
+            <div class="heart-decoration">💖</div>
+            <div class="main-quote">
+                爱情是一场自我修炼
+            </div>
+            <div class="sub-quote">
+                恋爱是人生的"照妖镜"，也是"放大镜"。<br>
+                它照出你的自私与软弱，也放大你的宽容与坚韧。
+            </div>
+            <div class="final-tip">
+                <p>✨ 永远保持爱人的能力，但永远不要把"被爱"作为维持自我价值的唯一来源</p>
+            </div>
+        </div>
+        <div class="page-indicator">13 / 14</div>
+    </div>
+</body>
+</html>

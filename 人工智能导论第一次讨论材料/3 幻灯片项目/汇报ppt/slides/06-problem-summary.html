@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>问题提炼</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+  <div class="slide">
+    <div class="slide-content">
+      <h2 class="page-title animate-slideInUp">问题提炼</h2>
+      <div class="two-column" style="margin-top: clamp(16px, 2vw, 32px);">
+        <div class="card animate-slideInLeft delay-1">
+          <h3 style="color: var(--secondary); margin-bottom: clamp(12px, 1.5vw, 24px);">
+            <span class="tag">任务一</span> 算法执行与追踪
+          </h3>
+          <div class="list-item">应用A*算法搜索路径</div>
+          <div class="list-item">评估函数：$f(n) = g(n) + h(n)$</div>
+          <div class="list-item">追踪每一步搜索树扩展过程</div>
+        </div>
+        <div class="card animate-slideInRight delay-2">
+          <h3 style="color: var(--secondary); margin-bottom: clamp(12px, 1.5vw, 24px);">
+            <span class="tag">任务二</span> 理论证明
+          </h3>
+          <div class="list-item">证明 $h(n)$ 是可采纳的</div>
+          <div class="list-item">证明：一致性 ⇒ 可采纳性</div>
+          <div class="list-item">构造：可采纳但不一致的反例</div>
+          <div class="list-item">分析：一致但不可采纳的可能性</div>
+        </div>
+      </div>
+    </div>
+    <script>
+      document.addEventListener("DOMContentLoaded", function() {
+        renderMathInElement(document.body, {
+          delimiters: [
+            {left: '$$', right: '$$', display: true},
+            {left: '$', right: '$', display: false}
+          ]
+        });
+      });
+    </script>
+  </div>
+</body>
+</html>

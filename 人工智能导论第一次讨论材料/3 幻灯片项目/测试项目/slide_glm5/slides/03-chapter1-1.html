@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>建立正确的恋爱观</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .chapter-container {
+      display: flex;
+      width: 90%;
+      max-width: 1300px;
+      gap: clamp(30px, 4vw, 60px);
+      align-items: center;
+    }
+    
+    .chapter-left {
+      flex: 0 0 35%;
+    }
+    
+    .chapter-number {
+      font-size: clamp(60px, 8vw, 120px);
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.15);
+      line-height: 1;
+    }
+    
+    .chapter-title {
+      font-size: clamp(28px, 3.5vw, 48px);
+      font-weight: 700;
+      color: var(--white);
+      margin-top: -20px;
+    }
+    
+    .chapter-subtitle {
+      font-size: clamp(16px, 2vw, 28px);
+      color: var(--secondary);
+      margin-top: clamp(10px, 1.5vw, 20px);
+    }
+    
+    .chapter-right {
+      flex: 1;
+    }
+    
+    .content-card {
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: clamp(12px, 1.5vw, 24px);
+      padding: clamp(20px, 3vw, 45px);
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    }
+    
+    .content-label {
+      font-size: clamp(12px, 1.3vw, 20px);
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: clamp(8px, 1vw, 15px);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+    
+    .content-main {
+      font-size: clamp(14px, 1.5vw, 24px);
+      color: var(--text-dark);
+      line-height: 1.8;
+      margin-bottom: clamp(15px, 2vw, 30px);
+    }
+    
+    .quote-highlight {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: var(--white);
+      padding: clamp(15px, 2vw, 30px);
+      border-radius: clamp(8px, 1vw, 15px);
+      font-size: clamp(14px, 1.5vw, 22px);
+      line-height: 1.6;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide">
+    <div class="chapter-container">
+      <div class="chapter-left">
+        <div class="chapter-number animate-fadeIn opacity-0">01</div>
+        <h1 class="chapter-title animate-slideInLeft delay-1 opacity-0">建立正确的恋爱观</h1>
+        <p class="chapter-subtitle animate-fadeIn delay-2 opacity-0">为什么想恋爱？</p>
+      </div>
+      <div class="chapter-right">
+        <div class="content-card animate-slideInRight delay-2 opacity-0">
+          <div class="content-label">深度剖析</div>
+          <p class="content-main">很多人因为孤独而恋爱，但这往往会导致"向外索取"。真正的恋爱是两个独立的灵魂互相吸引。</p>
+          <div class="quote-highlight">
+            💡 恋爱不是为了"找一个人来拯救自己"，而是为了与另一个人分享你已经很精彩的生活。
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="page-indicator">3 / 15</div>
+  </div>
+</body>
+</html>

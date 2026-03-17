@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>边界感的重要性</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .boundary-container {
+            padding: 40px 60px;
+            height: calc(100% - 60px);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .visual-box {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+            margin-bottom: 40px;
+            animation: scaleIn 0.8s ease-out;
+        }
+        .circle-visual {
+            position: relative;
+            width: 200px;
+            height: 200px;
+        }
+        .circle {
+            border: 4px solid var(--primary);
+            border-radius: 50%;
+            position: absolute;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: clamp(16px, 1.8vw, 20px);
+            color: var(--primary);
+            font-weight: bold;
+        }
+        .circle-1 {
+            width: 150px;
+            height: 150px;
+            left: 0;
+            background: rgba(233, 30, 99, 0.1);
+        }
+        .circle-2 {
+            width: 150px;
+            height: 150px;
+            right: 0;
+            background: rgba(255, 64, 129, 0.1);
+        }
+        .overlap-text {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            font-size: clamp(14px, 1.6vw, 18px);
+            color: var(--accent);
+            font-weight: bold;
+            white-space: nowrap;
+        }
+        .main-content {
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 10px 35px rgba(0,0,0,0.1);
+            animation: fadeIn 0.8s ease-out 0.4s both;
+        }
+        .main-content p {
+            font-size: clamp(18px, 2vw, 24px);
+            color: var(--text-secondary);
+            line-height: 1.8;
+            text-align: center;
+        }
+        .highlight {
+            color: var(--primary);
+            font-weight: bold;
+            font-size: clamp(20px, 2.3vw, 28px);
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <div class="boundary-container">
+            <div class="visual-box">
+                <div class="circle-visual">
+                    <div class="circle circle-1">我</div>
+                    <div class="circle circle-2">你</div>
+                    <div class="overlap-text">我们</div>
+                </div>
+            </div>
+            <div class="main-content">
+                <p>即使恋爱，也要有各自的社交圈和独处时间。</p>
+                <p style="margin-top: 20px;">
+                    <span class="highlight">健康的恋爱是"两个圆圈相交"</span><br>
+                    而不是"两个半圆拼成一个整圆"
+                </p>
+            </div>
+        </div>
+        <div class="page-indicator">10 / 14</div>
+    </div>
+</body>
+</html>

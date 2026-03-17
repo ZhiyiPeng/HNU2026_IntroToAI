@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>认知的重塑</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .stage-container {
+      width: 90%;
+      max-width: 1200px;
+    }
+    
+    .stage-title {
+      font-size: clamp(28px, 3.5vw, 48px);
+      font-weight: 700;
+      color: var(--white);
+      text-align: center;
+      margin-bottom: clamp(30px, 4vw, 50px);
+    }
+    
+    .stage-subtitle {
+      font-size: clamp(14px, 1.5vw, 22px);
+      color: var(--secondary);
+      text-align: center;
+      margin-bottom: clamp(25px, 3vw, 40px);
+    }
+    
+    .timeline-wrapper {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      position: relative;
+      padding: 0 clamp(20px, 3vw, 50px);
+    }
+    
+    .timeline-line {
+      position: absolute;
+      top: clamp(25px, 3vw, 45px);
+      left: 15%;
+      right: 15%;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent), var(--secondary), var(--accent));
+      border-radius: 2px;
+    }
+    
+    .stage-item {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+    
+    .stage-dot {
+      width: clamp(40px, 5vw, 70px);
+      height: clamp(40px, 5vw, 70px);
+      background: linear-gradient(135deg, var(--accent) 0%, var(--accent-light) 100%);
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: clamp(18px, 2.2vw, 32px);
+      margin-bottom: clamp(15px, 2vw, 25px);
+      border: 4px solid var(--white);
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    }
+    
+    .stage-name {
+      font-size: clamp(18px, 2.2vw, 32px);
+      font-weight: 700;
+      color: var(--secondary);
+      margin-bottom: clamp(8px, 1vw, 15px);
+    }
+    
+    .stage-duration {
+      font-size: clamp(12px, 1.3vw, 20px);
+      color: var(--accent-light);
+      margin-bottom: clamp(10px, 1.5vw, 18px);
+    }
+    
+    .stage-desc {
+      font-size: clamp(11px, 1.2vw, 18px);
+      color: rgba(255, 255, 255, 0.85);
+      line-height: 1.5;
+      max-width: 280px;
+    }
+    
+    .bottom-quote {
+      margin-top: clamp(30px, 4vw, 50px);
+      text-align: center;
+      padding: clamp(15px, 2vw, 30px);
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: clamp(10px, 1.2vw, 18px);
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    
+    .bottom-quote p {
+      font-size: clamp(14px, 1.5vw, 22px);
+      color: var(--white);
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide">
+    <div class="stage-container">
+      <h1 class="stage-title animate-fadeIn opacity-0">认知的重塑</h1>
+      <p class="stage-subtitle animate-fadeIn delay-1 opacity-0">爱情阶段论</p>
+      
+      <div class="timeline-wrapper">
+        <div class="timeline-line"></div>
+        
+        <div class="stage-item animate-slideInUp delay-2 opacity-0">
+          <div class="stage-dot">🔥</div>
+          <h3 class="stage-name">激情期</h3>
+          <p class="stage-duration">约 0.5-2 年</p>
+          <p class="stage-desc">多巴胺分泌，眼里只有对方的优点</p>
+        </div>
+        
+        <div class="stage-item animate-slideInUp delay-3 opacity-0">
+          <div class="stage-dot">⚡</div>
+          <h3 class="stage-name">磨合期</h3>
+          <p class="stage-duration">关键阶段</p>
+          <p class="stage-desc">滤镜消失，差异显现，考验沟通能力</p>
+        </div>
+        
+        <div class="stage-item animate-slideInUp delay-4 opacity-0">
+          <div class="stage-dot">🤝</div>
+          <h3 class="stage-name">共生期</h3>
+          <p class="stage-duration">稳定阶段</p>
+          <p class="stage-desc">跨越冲突，建立稳定的情感契约</p>
+        </div>
+      </div>
+      
+      <div class="bottom-quote animate-fadeIn delay-5 opacity-0">
+        <p>✨ 完美的伴侣不存在，存在的只有"愿意为了这段关系不断磨合"的伴侣</p>
+      </div>
+    </div>
+    <div class="page-indicator">4 / 15</div>
+  </div>
+</body>
+</html>

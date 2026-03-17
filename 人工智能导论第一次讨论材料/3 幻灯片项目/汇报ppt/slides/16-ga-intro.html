@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>遗传算法介绍</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+</head>
+<body>
+  <div class="slide">
+    <div class="slide-content">
+      <h2 class="page-title animate-slideInUp">遗传算法介绍</h2>
+      <div style="display: flex; flex-direction: column; gap: clamp(16px, 2vw, 32px); margin-top: clamp(16px, 2vw, 32px);">
+        <div class="two-column">
+          <div class="card animate-slideInLeft delay-1">
+            <h3 style="color: var(--secondary); margin-bottom: clamp(8px, 1vw, 16px); font-size: clamp(18px, 2vw, 30px);">定义</h3>
+            <p style="font-size: clamp(14px, 1.4vw, 22px); line-height: 1.8; color: var(--text-secondary);">
+              遗传算法(GA)是一种模拟<span class="highlight">自然选择</span>和<span class="highlight">遗传机制</span>的元启发式优化算法。
+            </p>
+          </div>
+          <div class="card animate-slideInRight delay-1">
+            <h3 style="color: var(--secondary); margin-bottom: clamp(8px, 1vw, 16px); font-size: clamp(18px, 2vw, 30px);">应用领域</h3>
+            <p style="font-size: clamp(14px, 1.4vw, 22px); line-height: 1.8; color: var(--text-secondary);">
+              自动控制、机器人学、图像处理、机器学习、组合优化、生产调度等
+            </p>
+          </div>
+        </div>
+        <div class="card animate-fadeIn delay-2" style="padding: clamp(20px, 2.5vw, 40px);">
+          <h3 style="color: var(--secondary); margin-bottom: clamp(12px, 1.5vw, 24px); font-size: clamp(20px, 2.2vw, 34px); text-align: center;">核心流程</h3>
+          <div class="mermaid" style="display: flex; justify-content: center;">
+flowchart LR
+    A([开始]) --> B[创建初始种群]
+    B --> C[计算适应度]
+    C --> D[选择]
+    D --> E[交叉]
+    E --> F[变异]
+    F --> G{终止?}
+    G -- no --> C
+    G -- yes --> H[输出最优解]
+    H --> I([结束])
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',
+        flowchart: { rankDirection: 'LR' },
+        themeVariables: {
+          primaryColor: '#06b6d4',
+          primaryTextColor: '#f8fafc',
+          primaryBorderColor: '#06b6d4',
+          lineColor: '#06b6d4',
+          secondaryColor: '#0f172a',
+          tertiaryColor: '#1e293b'
+        }
+      });
+    </script>
+  </div>
+</body>
+</html>

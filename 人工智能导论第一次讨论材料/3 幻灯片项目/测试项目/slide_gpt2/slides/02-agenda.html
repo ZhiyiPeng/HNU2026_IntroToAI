@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>目录</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    .agenda-card ul { list-style: none; display: flex; flex-direction: column; gap: 1vh; }
+    .agenda-card li { font-size: clamp(14px, 1.5vw, 22px); color: rgba(255,255,255,0.92); }
+    .agenda-card li span { color: var(--accent-light); font-weight: 800; margin-right: 0.5em; }
+  </style>
+</head>
+<body>
+  <div class="slide">
+    <div class="slide-header">
+      <div class="slide-title animate-slide-up">今日路线图</div>
+      <div class="slide-subtitle animate-fade delay-2">从观念到方法，再到长期经营</div>
+    </div>
+
+    <div class="content">
+      <div class="col">
+        <div class="card agenda-card animate-fade delay-1">
+          <div class="card-title">上半场：打底与开启</div>
+          <ul>
+            <li><span>01</span>前言：建立正确的恋爱观</li>
+            <li><span>02</span>准备阶段：成为更好的自己</li>
+            <li><span>03</span>相遇与吸引：开启一段关系</li>
+            <li><span>04</span>确立关系与磨合：深入了解</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card agenda-card animate-fade delay-2">
+          <div class="card-title">下半场：经营与修复</div>
+          <ul>
+            <li><span>05</span>维护与长久经营：爱情的保鲜</li>
+            <li><span>06</span>危机处理：当恋爱出现问题</li>
+            <li><span>07</span>结语：爱情是一场自我修炼</li>
+          </ul>
+        </div>
+        <div class="hintbar animate-fade delay-4">提示：←/→ 翻页，F 全屏，Home/End 首末页</div>
+      </div>
+    </div>
+
+    <div class="page-indicator">2 / 16</div>
+  </div>
+</body>
+</html>

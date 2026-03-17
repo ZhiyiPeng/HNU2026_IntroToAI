@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>可采纳性与一致性</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+  <div class="slide">
+    <div class="slide-content">
+      <h2 class="page-title animate-slideInUp">可采纳性与一致性</h2>
+      <div class="two-column" style="margin-top: clamp(12px, 1.5vw, 24px);">
+        <div class="card animate-slideInLeft delay-1">
+          <h3 style="color: var(--secondary); margin-bottom: clamp(12px, 1.5vw, 24px); font-size: clamp(18px, 2.2vw, 32px);">
+            <span class="tag success">可采纳性</span> Admissibility
+          </h3>
+          <p style="font-size: clamp(15px, 1.5vw, 24px); line-height: 1.7;">
+            启发式函数 $h(n)$ 是可采纳的，当且仅当：
+          </p>
+          <div class="formula" style="font-size: clamp(18px, 2vw, 30px);">$$h(n) \leq h^*(n)$$</div>
+          <p style="font-size: clamp(14px, 1.4vw, 22px); color: var(--text-secondary); margin-top: 12px;">
+            <strong>通俗解释：</strong>可采纳性意味着启发式函数<span class="highlight">永远不会高估</span>到达目标的代价。
+          </p>
+          <p style="font-size: clamp(13px, 1.3vw, 20px); color: var(--text-secondary); margin-top: 10px; line-height: 1.6;">
+            假设你要从寝室走路到综楼，真实最短距离是1公里。如果你估计距离是500米 → 可采纳（乐观估计）；如果你估计距离是2公里 → 不可采纳（悲观估计）。
+          </p>
+          <p style="font-size: clamp(13px, 1.3vw, 20px); color: var(--text-secondary); margin-top: 10px; line-height: 1.6;">
+            <strong>为什么重要？</strong>如果 $h(n)$ 可采纳，A*算法<span class="highlight">保证能找到最优解。</span> 这是因为可采纳的启发式让 A* 成为"乐观的探索者"，它相信每条路径都可能通向更优解，因此不会过早放弃任何可能的最优路径。
+          </p>
+        </div>
+        <div class="card animate-slideInRight delay-2">
+          <h3 style="color: var(--secondary); margin-bottom: clamp(12px, 1.5vw, 24px); font-size: clamp(18px, 2.2vw, 32px);">
+            <span class="tag">一致性</span> Consistency
+          </h3>
+          <p style="font-size: clamp(15px, 1.5vw, 24px); line-height: 1.7;">
+            启发式函数 $h(n)$ 是一致的，当且仅当：
+          </p>
+          <div class="formula" style="font-size: clamp(18px, 2vw, 30px);">$$h(n) \leq c(n,n') + h(n')$$</div>
+          <p style="font-size: clamp(14px, 1.4vw, 22px); color: var(--text-secondary); margin-top: 12px;">
+            <strong>通俗解释：</strong>一致性意味着从当前节点估计到目标的代价，不应该大于"先到邻居，再从邻居估计到目标"的总代价。
+            这很合理，因为我们希望绕路不应该让估计变得更乐观。
+          </p>
+          <p style="font-size: clamp(13px, 1.3vw, 20px); color: var(--text-secondary); margin-top: 10px; line-height: 1.6;">
+            你在寝室，想去大操场，中间经过综楼。一致性要求：寝室到操场估计距离 ≤ 寝室到综楼距离 + 综楼到操场的估计距离。
+          </p>
+        </div>
+      </div>
+    </div>
+    <script>
+      document.addEventListener("DOMContentLoaded", function() {
+        renderMathInElement(document.body, {
+          delimiters: [
+            {left: '$$', right: '$$', display: true},
+            {left: '$', right: '$', display: false}
+          ]
+        });
+      });
+    </script>
+  </div>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>暧昧期的边界与节奏</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .ambiguous-container {
+            padding: 40px 60px;
+            height: calc(100% - 60px);
+            display: flex;
+            flex-direction: column;
+        }
+        .page-title {
+            font-size: clamp(36px, 5vw, 56px);
+            color: var(--primary);
+            text-align: center;
+            margin-bottom: 10px;
+            animation: fadeIn 0.6s ease-out;
+        }
+        .page-subtitle {
+            font-size: clamp(18px, 2vw, 26px);
+            color: var(--text-secondary);
+            text-align: center;
+            margin-bottom: 40px;
+            animation: fadeIn 0.6s ease-out 0.2s both;
+        }
+        .tips-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            flex: 1;
+        }
+        .tip-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+            animation: fadeIn 0.8s ease-out both;
+        }
+        .tip-card:nth-child(1) { animation-delay: 0.3s; border-top: 4px solid #ff6b6b; }
+        .tip-card:nth-child(2) { animation-delay: 0.5s; border-top: 4px solid #4ecdc4; }
+        .tip-icon {
+            font-size: clamp(40px, 4vw, 60px);
+            margin-bottom: 15px;
+        }
+        .tip-card h3 {
+            font-size: clamp(22px, 2.5vw, 30px);
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+        .tip-card p {
+            font-size: clamp(16px, 1.8vw, 20px);
+            color: var(--text-secondary);
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+        .warning-box {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+        .warning-box p {
+            font-size: clamp(14px, 1.6vw, 18px);
+            color: #856404;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <div class="ambiguous-container">
+            <h1 class="page-title">暧昧期的边界与节奏</h1>
+            <p class="page-subtitle">把握分寸，让感情自然升温</p>
+            <div class="tips-wrapper">
+                <div class="tip-card">
+                    <div class="tip-icon">🎭</div>
+                    <h3>不要过度输出</h3>
+                    <p>适当保留神秘感，不要通过夺命连环 call 表现占有欲。给彼此一些空间和呼吸的距离。</p>
+                    <div class="warning-box">
+                        ⚠️ 过度热情会吓跑对方
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">📊</div>
+                    <h3>试探与反馈</h3>
+                    <p>观察对方对你的邀约是否有回应。如果多次被动，需学会及时止损，不要一味付出。</p>
+                    <div class="warning-box">
+                        ⚠️ 双向奔赴才有意义
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="page-indicator">7 / 14</div>
+    </div>
+</body>
+</html>

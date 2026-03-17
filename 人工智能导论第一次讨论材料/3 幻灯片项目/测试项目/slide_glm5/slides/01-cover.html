@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>封面 - 恋爱指南</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .cover-container {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      height: 100%;
+      position: relative;
+      z-index: 1;
+    }
+    
+    .cover-title {
+      font-size: clamp(48px, 7vw, 100px);
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: clamp(15px, 2vw, 30px);
+      text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+    }
+    
+    .cover-subtitle {
+      font-size: clamp(20px, 2.5vw, 36px);
+      color: var(--secondary);
+      font-weight: 400;
+      margin-bottom: clamp(30px, 4vw, 60px);
+    }
+    
+    .cover-decoration {
+      width: clamp(80px, 10vw, 150px);
+      height: 3px;
+      background: linear-gradient(90deg, transparent, var(--accent), transparent);
+      margin-bottom: clamp(20px, 3vw, 40px);
+    }
+    
+    .cover-icon {
+      font-size: clamp(40px, 5vw, 80px);
+      margin-bottom: clamp(20px, 3vw, 40px);
+    }
+  </style>
+</head>
+<body>
+  <div class="slide">
+    <div class="heart-decoration heart-1">💕</div>
+    <div class="heart-decoration heart-2">💗</div>
+    <div class="heart-decoration heart-3">💖</div>
+    <div class="heart-decoration heart-4">💝</div>
+    
+    <div class="cover-container">
+      <div class="cover-icon animate-scaleIn opacity-0">💑</div>
+      <h1 class="cover-title animate-fadeIn delay-2 opacity-0">恋爱指南</h1>
+      <div class="cover-decoration animate-scaleIn delay-3 opacity-0"></div>
+      <p class="cover-subtitle animate-fadeIn delay-4 opacity-0">从相遇到相守的全过程指南</p>
+    </div>
+    
+    <div class="page-indicator">1 / 15</div>
+  </div>
+</body>
+</html>

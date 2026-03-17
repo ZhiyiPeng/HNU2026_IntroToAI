@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>爱的五种语言</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .love-lang-container {
+            padding: 40px 60px;
+            height: calc(100% - 60px);
+        }
+        .page-title {
+            font-size: clamp(36px, 5vw, 56px);
+            color: var(--primary);
+            text-align: center;
+            margin-bottom: 10px;
+            animation: fadeIn 0.6s ease-out;
+        }
+        .page-subtitle {
+            font-size: clamp(18px, 2vw, 26px);
+            color: var(--text-secondary);
+            text-align: center;
+            margin-bottom: 30px;
+            animation: fadeIn 0.6s ease-out 0.2s both;
+        }
+        .languages-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 20px;
+            height: calc(100% - 100px);
+        }
+        .lang-card {
+            background: white;
+            padding: 20px 15px;
+            border-radius: 12px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+            text-align: center;
+            animation: scaleIn 0.7s ease-out both;
+            transition: transform 0.3s;
+        }
+        .lang-card:hover {
+            transform: translateY(-5px) scale(1.05);
+        }
+        .lang-card:nth-child(1) { animation-delay: 0.1s; border-top: 4px solid #ff6b6b; }
+        .lang-card:nth-child(2) { animation-delay: 0.2s; border-top: 4px solid #4ecdc4; }
+        .lang-card:nth-child(3) { animation-delay: 0.3s; border-top: 4px solid #ffd93d; }
+        .lang-card:nth-child(4) { animation-delay: 0.4s; border-top: 4px solid #6bcf7f; }
+        .lang-card:nth-child(5) { animation-delay: 0.5s; border-top: 4px solid #a55eea; }
+        .lang-icon {
+            font-size: clamp(35px, 4vw, 50px);
+            margin-bottom: 12px;
+        }
+        .lang-card h3 {
+            font-size: clamp(16px, 2vw, 20px);
+            color: var(--primary);
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        .lang-card p {
+            font-size: clamp(12px, 1.4vw, 16px);
+            color: var(--text-secondary);
+            line-height: 1.5;
+        }
+        .tip-box {
+            background: var(--primary-light);
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            margin-top: 20px;
+            animation: fadeIn 0.7s ease-out 0.7s both;
+        }
+        .tip-box p {
+            font-size: clamp(14px, 1.6vw, 18px);
+            color: var(--primary);
+            font-weight: bold;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <div class="love-lang-container">
+            <h1 class="page-title">爱的五种语言</h1>
+            <p class="page-subtitle">用对方能听懂的方式去爱</p>
+            <div class="languages-grid">
+                <div class="lang-card">
+                    <div class="lang-icon">💬</div>
+                    <h3>肯定的言词</h3>
+                    <p>赞美、鼓励、表达欣赏</p>
+                </div>
+                <div class="lang-card">
+                    <div class="lang-icon">⏰</div>
+                    <h3>精心的时刻</h3>
+                    <p>专注、无干扰的共度时光</p>
+                </div>
+                <div class="lang-card">
+                    <div class="lang-icon">🎁</div>
+                    <h3>赠送礼物</h3>
+                    <p>价值不在于贵，而在于用心</p>
+                </div>
+                <div class="lang-card">
+                    <div class="lang-icon">🤝</div>
+                    <h3>服务的行动</h3>
+                    <p>用行动表达关爱</p>
+                </div>
+                <div class="lang-card">
+                    <div class="lang-icon">🤗</div>
+                    <h3>身体接触</h3>
+                    <p>牵手、拥抱等亲密接触</p>
+                </div>
+            </div>
+            <div class="tip-box">
+                <p>💡 找出你和伴侣的"母语"，用对方能听懂的方式去爱</p>
+            </div>
+        </div>
+        <div class="page-indicator">11 / 14</div>
+    </div>
+</body>
+</html>

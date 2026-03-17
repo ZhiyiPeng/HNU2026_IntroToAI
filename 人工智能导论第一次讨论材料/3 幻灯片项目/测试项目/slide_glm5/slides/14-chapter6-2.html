@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>分手后的成长</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .growth-container {
+      width: 90%;
+      max-width: 1100px;
+    }
+    
+    .growth-header {
+      text-align: center;
+      margin-bottom: clamp(30px, 4vw, 50px);
+    }
+    
+    .growth-title {
+      font-size: clamp(28px, 3.5vw, 48px);
+      font-weight: 700;
+      color: var(--white);
+    }
+    
+    .growth-main {
+      text-align: center;
+      margin-bottom: clamp(30px, 4vw, 50px);
+    }
+    
+    .growth-quote {
+      font-size: clamp(18px, 2.2vw, 34px);
+      color: var(--white);
+      line-height: 1.6;
+      font-weight: 300;
+    }
+    
+    .growth-cards {
+      display: flex;
+      gap: clamp(20px, 2.5vw, 40px);
+      justify-content: center;
+    }
+    
+    .growth-card {
+      flex: 1;
+      max-width: 400px;
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: clamp(12px, 1.5vw, 24px);
+      padding: clamp(20px, 2.5vw, 40px);
+      text-align: center;
+    }
+    
+    .card-icon {
+      font-size: clamp(32px, 4vw, 60px);
+      margin-bottom: clamp(12px, 1.5vw, 20px);
+    }
+    
+    .card-question {
+      font-size: clamp(14px, 1.5vw, 24px);
+      color: var(--text-dark);
+      line-height: 1.6;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide">
+    <div class="growth-container">
+      <div class="growth-header">
+        <h1 class="growth-title animate-fadeIn opacity-0">分手后的成长</h1>
+      </div>
+      
+      <div class="growth-main">
+        <p class="growth-quote animate-scaleIn delay-2 opacity-0">
+          不要把前任<span style="color: var(--accent-light);">妖魔化</span>或<span style="color: var(--secondary);">神圣化</span>
+        </p>
+      </div>
+      
+      <div class="growth-cards">
+        <div class="growth-card animate-slideInLeft delay-3 opacity-0">
+          <div class="card-icon">📚</div>
+          <p class="card-question">我在这段关系里<br>学到了什么？</p>
+        </div>
+        
+        <div class="growth-card animate-slideInRight delay-4 opacity-0">
+          <div class="card-icon">🌱</div>
+          <p class="card-question">我下一次可以<br>做得更好的是什么？</p>
+        </div>
+      </div>
+    </div>
+    <div class="page-indicator">14 / 15</div>
+  </div>
+</body>
+</html>

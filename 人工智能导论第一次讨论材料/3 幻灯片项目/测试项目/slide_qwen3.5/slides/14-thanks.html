@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>感谢观看</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .thank-container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: calc(100% - 60px);
+            background: linear-gradient(135deg, #ff6b6b 0%, #ff8e8e 100%);
+        }
+        .thank-title {
+            font-size: clamp(48px, 6vw, 96px);
+            color: white;
+            font-weight: bold;
+            margin-bottom: 30px;
+            animation: scaleIn 0.8s ease-out;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        .thank-subtitle {
+            font-size: clamp(24px, 3vw, 36px);
+            color: rgba(255,255,255,0.9);
+            animation: fadeIn 0.8s ease-out 0.3s both;
+        }
+        .heart-animation {
+            font-size: clamp(60px, 7vw, 120px);
+            margin-bottom: 40px;
+            animation: heartbeat 1.2s infinite;
+        }
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+        .blessing {
+            font-size: clamp(18px, 2vw, 26px);
+            color: white;
+            margin-top: 40px;
+            animation: fadeIn 0.8s ease-out 0.6s both;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <div class="thank-container">
+            <div class="heart-animation">💕</div>
+            <h1 class="thank-title">感谢观看</h1>
+            <p class="thank-subtitle">愿每个人都能收获美好的爱情</p>
+            <div class="blessing">
+                ✨ 从相遇到相守，愿你被温柔以待 ✨
+            </div>
+        </div>
+        <div class="page-indicator">14 / 14</div>
+    </div>
+</body>
+</html>

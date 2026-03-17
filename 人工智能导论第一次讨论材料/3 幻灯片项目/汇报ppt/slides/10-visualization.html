@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>搜索过程可视化</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="slide">
+    <div class="slide-content">
+      <h2 class="page-title animate-slideInUp">搜索过程可视化</h2>
+      <div style="display: flex; flex-direction: column; align-items: center; margin-top: clamp(20px, 3vw, 40px);">
+        <div class="diagram-placeholder animate-scaleIn delay-1" style="width: 80%; min-height: clamp(200px, 25vw, 400px);">
+          <div class="icon">🔍</div>
+          <p style="font-size: clamp(16px, 1.5vw, 24px);">A*搜索树扩展动画</p>
+          <p style="font-size: clamp(12px, 1vw, 16px); color: var(--text-secondary); margin-top: 12px;">
+            展示从Fagaras到Craiova的搜索过程
+          </p>
+        </div>
+        <button class="api-button animate-slideInUp delay-2" style="margin-top: clamp(16px, 2vw, 32px);" onclick="fetch('http://localhost:8765/launch/astar')">
+          ▶ 启动可视化演示
+        </button>
+        <p style="font-size: clamp(10px, 0.9vw, 14px); color: var(--text-secondary); margin-top: 8px;">
+          需要启动本地服务器：localhost:8765
+        </p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

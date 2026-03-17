@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>目录</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .toc-container {
+      display: flex;
+      width: 85%;
+      max-width: 1100px;
+      gap: clamp(30px, 4vw, 60px);
+    }
+    
+    .toc-left {
+      flex: 0 0 auto;
+      display: flex;
+      align-items: flex-start;
+    }
+    
+    .toc-title {
+      font-size: clamp(40px, 5vw, 72px);
+      font-weight: 700;
+      color: var(--white);
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      letter-spacing: 0.3em;
+    }
+    
+    .toc-right {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    
+    .toc-item {
+      display: flex;
+      align-items: center;
+      padding: clamp(10px, 1.5vw, 20px) 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+      transition: all 0.3s ease;
+    }
+    
+    .toc-item:hover {
+      padding-left: 10px;
+      border-bottom-color: var(--accent);
+    }
+    
+    .toc-number {
+      font-size: clamp(18px, 2vw, 28px);
+      font-weight: 700;
+      color: var(--accent);
+      min-width: clamp(35px, 4vw, 55px);
+    }
+    
+    .toc-text {
+      font-size: clamp(14px, 1.6vw, 24px);
+      color: var(--white);
+    }
+  </style>
+</head>
+<body>
+  <div class="slide">
+    <div class="toc-container">
+      <div class="toc-left">
+        <h1 class="toc-title animate-fadeIn opacity-0">目录</h1>
+      </div>
+      <div class="toc-right">
+        <div class="toc-item animate-slideInRight delay-1 opacity-0">
+          <span class="toc-number">一</span>
+          <span class="toc-text">建立正确的恋爱观</span>
+        </div>
+        <div class="toc-item animate-slideInRight delay-2 opacity-0">
+          <span class="toc-number">二</span>
+          <span class="toc-text">准备阶段：成为更好的自己</span>
+        </div>
+        <div class="toc-item animate-slideInRight delay-3 opacity-0">
+          <span class="toc-number">三</span>
+          <span class="toc-text">相遇与吸引：开启一段关系</span>
+        </div>
+        <div class="toc-item animate-slideInRight delay-4 opacity-0">
+          <span class="toc-number">四</span>
+          <span class="toc-text">确立关系与磨合：深入了解</span>
+        </div>
+        <div class="toc-item animate-slideInRight delay-5 opacity-0">
+          <span class="toc-number">五</span>
+          <span class="toc-text">维护与长久经营：爱情的保鲜</span>
+        </div>
+        <div class="toc-item animate-slideInRight delay-6 opacity-0">
+          <span class="toc-number">六</span>
+          <span class="toc-text">危机处理：当恋爱出现问题</span>
+        </div>
+        <div class="toc-item animate-slideInRight delay-7 opacity-0">
+          <span class="toc-number">七</span>
+          <span class="toc-text">结语：爱情是一场自我修炼</span>
+        </div>
+      </div>
+    </div>
+    <div class="page-indicator">2 / 15</div>
+  </div>
+</body>
+</html>

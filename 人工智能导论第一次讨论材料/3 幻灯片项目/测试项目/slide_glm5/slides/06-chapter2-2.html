@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>提升自我价值</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .value-container {
+      width: 90%;
+      max-width: 1200px;
+    }
+    
+    .value-header {
+      text-align: center;
+      margin-bottom: clamp(30px, 4vw, 50px);
+    }
+    
+    .value-title {
+      font-size: clamp(28px, 3.5vw, 48px);
+      font-weight: 700;
+      color: var(--white);
+    }
+    
+    .value-cards {
+      display: flex;
+      gap: clamp(25px, 3vw, 50px);
+    }
+    
+    .value-card {
+      flex: 1;
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: clamp(15px, 2vw, 30px);
+      padding: clamp(25px, 3vw, 50px);
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .value-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+    }
+    
+    .value-icon {
+      font-size: clamp(50px, 6vw, 90px);
+      margin-bottom: clamp(15px, 2vw, 25px);
+    }
+    
+    .value-name {
+      font-size: clamp(22px, 2.5vw, 36px);
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: clamp(12px, 1.5vw, 20px);
+    }
+    
+    .value-desc {
+      font-size: clamp(14px, 1.5vw, 22px);
+      color: var(--text-dark);
+      line-height: 1.7;
+    }
+    
+    .value-highlight {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--accent) 0%, var(--accent-light) 100%);
+      color: var(--white);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: clamp(12px, 1.2vw, 18px);
+      margin-top: clamp(10px, 1.5vw, 18px);
+    }
+  </style>
+</head>
+<body>
+  <div class="slide">
+    <div class="value-container">
+      <div class="value-header">
+        <h1 class="value-title animate-fadeIn opacity-0">提升自我价值</h1>
+      </div>
+      
+      <div class="value-cards">
+        <div class="value-card animate-slideInLeft delay-2 opacity-0">
+          <div class="value-icon">🏃</div>
+          <h3 class="value-name">身体管理</h3>
+          <p class="value-desc">保持健康的形象，这不仅是为了吸引，更是为了自信。</p>
+          <span class="value-highlight">自信源于自律</span>
+        </div>
+        
+        <div class="value-card animate-slideInRight delay-3 opacity-0">
+          <div class="value-icon">💰</div>
+          <h3 class="value-name">经济独立</h3>
+          <p class="value-desc">恋爱需要基础。金钱观在初期虽然不直接体现，但影响未来的抗风险能力。</p>
+          <span class="value-highlight">独立才有选择权</span>
+        </div>
+      </div>
+    </div>
+    <div class="page-indicator">6 / 15</div>
+  </div>
+</body>
+</html>

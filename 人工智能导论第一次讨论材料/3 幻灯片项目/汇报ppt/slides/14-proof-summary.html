@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>证明总结</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+  <div class="slide">
+    <div class="slide-content">
+      <h2 class="page-title animate-slideInUp">证明总结</h2>
+      <div style="max-width: 900px; margin: clamp(16px, 2vw, 32px) auto;">
+        <table class="animate-scaleIn delay-1">
+          <thead>
+            <tr>
+              <th>问题</th>
+              <th>结论</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>题目中的 $h(n)$ 是否可采纳？</td>
+              <td><span class="tag success">是</span> 由三角不等式可证</td>
+            </tr>
+            <tr>
+              <td>一致性 ⇒ 可采纳性？</td>
+              <td><span class="tag success">是</span> 沿最优路径累加可证</td>
+            </tr>
+            <tr>
+              <td>可采纳但不一致？</td>
+              <td><span class="tag warning">可能</span> 构造了具体反例</td>
+            </tr>
+            <tr>
+              <td>一致但不可采纳？</td>
+              <td><span class="tag error">不可能</span> 在 $h(G)=0$ 条件下</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="conclusion-box animate-slideInUp delay-2" style="margin-top: clamp(16px, 2vw, 32px);">
+          <div class="label">核心关系</div>
+          <div class="content">一致性 ⊂ 可采纳性（一致性是可采纳性的充分条件）</div>
+        </div>
+      </div>
+    </div>
+    <script>
+      document.addEventListener("DOMContentLoaded", function() {
+        renderMathInElement(document.body, {
+          delimiters: [
+            {left: '$$', right: '$$', display: true},
+            {left: '$', right: '$', display: false}
+          ]
+        });
+      });
+    </script>
+  </div>
+</body>
+</html>

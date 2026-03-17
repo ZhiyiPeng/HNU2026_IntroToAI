@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>非暴力沟通</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .nvc-container {
+            padding: 40px 60px;
+            height: calc(100% - 60px);
+        }
+        .page-title {
+            font-size: clamp(36px, 5vw, 56px);
+            color: var(--primary);
+            text-align: center;
+            margin-bottom: 10px;
+            animation: fadeIn 0.6s ease-out;
+        }
+        .page-subtitle {
+            font-size: clamp(18px, 2vw, 26px);
+            color: var(--text-secondary);
+            text-align: center;
+            margin-bottom: 40px;
+            animation: fadeIn 0.6s ease-out 0.2s both;
+        }
+        .formula-box {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            margin-bottom: 30px;
+            animation: scaleIn 0.7s ease-out 0.3s both;
+        }
+        .formula-box h3 {
+            font-size: clamp(24px, 3vw, 32px);
+            margin-bottom: 15px;
+        }
+        .formula {
+            font-size: clamp(20px, 2.5vw, 28px);
+            font-weight: bold;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .formula span {
+            background: rgba(255,255,255,0.2);
+            padding: 10px 20px;
+            border-radius: 8px;
+        }
+        .examples-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+        .example-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+            animation: fadeIn 0.7s ease-out both;
+        }
+        .example-card:nth-child(1) { animation-delay: 0.5s; border-top: 4px solid #f44336; }
+        .example-card:nth-child(2) { animation-delay: 0.7s; border-top: 4px solid #4CAF50; }
+        .example-card h4 {
+            font-size: clamp(20px, 2.5vw, 26px);
+            margin-bottom: 15px;
+        }
+        .example-card p {
+            font-size: clamp(16px, 1.8vw, 20px);
+            line-height: 1.7;
+            font-style: italic;
+        }
+        .wrong h4 { color: #f44336; }
+        .right h4 { color: #4CAF50; }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <div class="nvc-container">
+            <h1 class="page-title">磨合期的核心策略</h1>
+            <p class="page-subtitle">非暴力沟通公式</p>
+            <div class="formula-box">
+                <h3>沟通四要素</h3>
+                <div class="formula">
+                    <span>观察</span>
+                    <span>+</span>
+                    <span>感受</span>
+                    <span>+</span>
+                    <span>需要</span>
+                    <span>+</span>
+                    <span>请求</span>
+                </div>
+            </div>
+            <div class="examples-grid">
+                <div class="example-card wrong">
+                    <h4>❌ 错误表达</h4>
+                    <p>"你从来不回我信息，你根本不在乎我。"</p>
+                </div>
+                <div class="example-card right">
+                    <h4>✅ 正确表达</h4>
+                    <p>"我看到你这周晚上都没有回我消息（观察），我感到有点被冷落（感受），因为我希望能多和你交流（需要），今晚我们能聊一会儿吗？（请求）"</p>
+                </div>
+            </div>
+        </div>
+        <div class="page-indicator">9 / 14</div>
+    </div>
+</body>
+</html>

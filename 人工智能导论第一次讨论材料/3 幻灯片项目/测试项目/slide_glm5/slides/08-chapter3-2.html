@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>初次接触与暧昧期</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .contact-container {
+      width: 90%;
+      max-width: 1200px;
+    }
+    
+    .contact-header {
+      text-align: center;
+      margin-bottom: clamp(25px, 3vw, 40px);
+    }
+    
+    .contact-title {
+      font-size: clamp(28px, 3.5vw, 48px);
+      font-weight: 700;
+      color: var(--white);
+    }
+    
+    .contact-content {
+      display: flex;
+      gap: clamp(20px, 2.5vw, 40px);
+    }
+    
+    .contact-card {
+      flex: 1;
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: clamp(12px, 1.5vw, 24px);
+      padding: clamp(20px, 2.5vw, 40px);
+    }
+    
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: clamp(10px, 1.5vw, 20px);
+      margin-bottom: clamp(15px, 2vw, 25px);
+    }
+    
+    .card-icon {
+      font-size: clamp(28px, 3.5vw, 50px);
+    }
+    
+    .card-title {
+      font-size: clamp(18px, 2.2vw, 32px);
+      font-weight: 700;
+      color: var(--primary);
+    }
+    
+    .card-main {
+      font-size: clamp(14px, 1.5vw, 24px);
+      color: var(--text-dark);
+      line-height: 1.7;
+      margin-bottom: clamp(12px, 1.5vw, 20px);
+    }
+    
+    .card-tip {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: var(--white);
+      padding: clamp(10px, 1.2vw, 18px);
+      border-radius: clamp(8px, 1vw, 15px);
+      font-size: clamp(12px, 1.3vw, 20px);
+    }
+    
+    .tip-list {
+      margin-top: clamp(10px, 1.2vw, 18px);
+    }
+    
+    .tip-item {
+      display: flex;
+      align-items: flex-start;
+      gap: clamp(8px, 1vw, 15px);
+      margin-bottom: clamp(8px, 1vw, 15px);
+      font-size: clamp(12px, 1.3vw, 20px);
+    }
+    
+    .tip-bullet {
+      color: var(--accent);
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide">
+    <div class="contact-container">
+      <div class="contact-header">
+        <h1 class="contact-title animate-fadeIn opacity-0">初次接触与暧昧期</h1>
+      </div>
+      
+      <div class="contact-content">
+        <div class="contact-card animate-slideInLeft delay-2 opacity-0">
+          <div class="card-header">
+            <span class="card-icon">👂</span>
+            <h3 class="card-title">倾听的艺术</h3>
+          </div>
+          <p class="card-main">80%的时间倾听，20%的时间反馈。通过开放式问题引导对方分享。</p>
+          <div class="card-tip">
+            <strong>示例：</strong><br>
+            ❌ "你做什么工作的？"<br>
+            ✅ "你当时为什么会选择做这个行业？"
+          </div>
+        </div>
+        
+        <div class="contact-card animate-slideInRight delay-3 opacity-0">
+          <div class="card-header">
+            <span class="card-icon">💕</span>
+            <h3 class="card-title">边界与节奏</h3>
+          </div>
+          <div class="tip-list">
+            <div class="tip-item">
+              <span class="tip-bullet">01</span>
+              <span>不要过度输出：适当保留神秘感</span>
+            </div>
+            <div class="tip-item">
+              <span class="tip-bullet">02</span>
+              <span>避免夺命连环call表现占有欲</span>
+            </div>
+            <div class="tip-item">
+              <span class="tip-bullet">03</span>
+              <span>试探与反馈：观察对方回应</span>
+            </div>
+            <div class="tip-item">
+              <span class="tip-bullet">04</span>
+              <span>如果多次被动，学会及时止损</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="page-indicator">8 / 15</div>
+  </div>
+</body>
+</html>

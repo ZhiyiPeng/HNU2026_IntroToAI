@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A*算法介绍</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+  <div class="slide">
+    <div class="slide-content">
+      <h2 class="page-title animate-slideInUp">A*算法介绍</h2>
+      <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: clamp(16px, 2vw, 32px); margin-top: clamp(16px, 2vw, 32px);">
+        <div class="card animate-slideInLeft delay-1">
+          <h3 style="color: var(--secondary); margin-bottom: clamp(12px, 1.5vw, 24px); font-size: clamp(18px, 2.2vw, 32px);">核心思路</h3>
+          <p style="font-size: clamp(14px, 1.5vw, 24px); line-height: 1.8; color: var(--text-secondary);">
+            A*算法是一种<span class="highlight">启发式搜索</span>，每次优先挑选<span class="highlight">f(n)最小</span>的节点进行扩展。
+          </p>
+          <p style="font-size: clamp(14px, 1.5vw, 24px); line-height: 1.8; margin-top: 12px; color: var(--text-secondary);">
+            算法将所有待探索节点放入优先队列，按f值排序，保证搜索方向最优。
+          </p>
+        </div>
+        <div class="card animate-slideInUp delay-2">
+          <h3 style="color: var(--secondary); margin-bottom: clamp(12px, 1.5vw, 24px); font-size: clamp(18px, 2.2vw, 32px);">评估公式</h3>
+          <div class="formula" style="font-size: clamp(18px, 2vw, 30px);">$$f(n) = g(n) + h(n)$$</div>
+          <div style="font-size: clamp(14px, 1.4vw, 22px); margin-top: 12px;">
+            <p style="margin-bottom: 8px;"><span class="highlight">$g(n)$</span>：起始到当前的实际代价</p>
+            <p style="margin-bottom: 8px;"><span class="highlight">$h(n)$</span>：当前到目标的估计代价</p>
+            <p><span class="highlight">$f(n)$</span>：经过n到达目标的估计总代价</p>
+          </div>
+        </div>
+        <div class="card animate-slideInRight delay-3">
+          <h3 style="color: var(--secondary); margin-bottom: clamp(12px, 1.5vw, 24px); font-size: clamp(18px, 2.2vw, 32px);">通俗理解</h3>
+          <p style="font-size: clamp(13px, 1.3vw, 20px); line-height: 1.7; color: var(--text-secondary);">
+            你要从寝室走路去大操场，假设现在走到了研楼：
+          </p>
+          <ul style="font-size: clamp(13px, 1.3vw, 20px); line-height: 1.7; margin-top: 10px; padding-left: 20px; color: var(--text-secondary);">
+            <li><span class="highlight">$g(n)$</span> 是你已经走过的路程，例如 寝室-综楼-研楼 共 2公里</li>
+            <li><span class="highlight">$h(n)$</span> 是你根据地图估计的剩余路程，例如研楼-院楼-大操场 估计共 1.5公里 </li>
+            <li><span class="highlight">$f(n)$</span> 是预计的总路程，即3.5公里</li>
+          </ul>
+          <p style="font-size: clamp(13px, 1.3vw, 20px); line-height: 1.7; margin-top: 12px; color: var(--text-secondary);">
+            A* 算法总是优先探索"预计总路程最短"的路径，这样既不会像广搜或深搜那样盲目，也不会像贪婪搜索那样可能走错路。
+          </p>
+        </div>
+      </div>
+    </div>
+    <script>
+      document.addEventListener("DOMContentLoaded", function() {
+        renderMathInElement(document.body, {
+          delimiters: [
+            {left: '$$', right: '$$', display: true},
+            {left: '$', right: '$', display: false}
+          ]
+        });
+      });
+    </script>
+  </div>
+</body>
+</html>

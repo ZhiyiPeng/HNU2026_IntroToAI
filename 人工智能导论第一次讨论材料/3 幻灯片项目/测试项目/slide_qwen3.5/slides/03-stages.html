@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>恋爱阶段论</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .stages-container {
+            padding: 40px 60px;
+            height: calc(100% - 60px);
+            display: flex;
+            flex-direction: column;
+        }
+        .page-title {
+            font-size: clamp(36px, 5vw, 56px);
+            color: var(--primary);
+            text-align: center;
+            margin-bottom: 10px;
+            animation: fadeIn 0.6s ease-out;
+        }
+        .page-subtitle {
+            font-size: clamp(18px, 2vw, 26px);
+            color: var(--text-secondary);
+            text-align: center;
+            margin-bottom: 40px;
+            animation: fadeIn 0.6s ease-out 0.2s both;
+        }
+        .stages-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            flex: 1;
+        }
+        .stage-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+        }
+        .stage-card:hover {
+            transform: translateY(-5px);
+        }
+        .stage-icon {
+            font-size: clamp(40px, 4vw, 60px);
+            margin-bottom: 15px;
+        }
+        .stage-title {
+            font-size: clamp(24px, 3vw, 32px);
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+        .stage-desc {
+            font-size: clamp(16px, 1.8vw, 20px);
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+        .stage-card:nth-child(1) { animation: scaleIn 0.6s ease-out 0.3s both; border-top: 4px solid #ff6b6b; }
+        .stage-card:nth-child(2) { animation: scaleIn 0.6s ease-out 0.5s both; border-top: 4px solid #ffd93d; }
+        .stage-card:nth-child(3) { animation: scaleIn 0.6s ease-out 0.7s both; border-top: 4px solid #6bcf7f; }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <div class="stages-container">
+            <h1 class="page-title">爱情的三个阶段</h1>
+            <p class="page-subtitle">从激情到共生的旅程</p>
+            <div class="stages-grid">
+                <div class="stage-card">
+                    <div class="stage-icon">🔥</div>
+                    <div class="stage-title">激情期</div>
+                    <div class="stage-desc">多巴胺分泌，眼里只有对方的优点。持续时间约 0.5-2 年，充满浪漫与甜蜜。</div>
+                </div>
+                <div class="stage-card">
+                    <div class="stage-icon">⚖️</div>
+                    <div class="stage-title">磨合期</div>
+                    <div class="stage-desc">滤镜消失，差异显现。这是考验沟通能力的关键阶段，需要理解与包容。</div>
+                </div>
+                <div class="stage-card">
+                    <div class="stage-icon">💞</div>
+                    <div class="stage-title">共生期</div>
+                    <div class="stage-desc">跨越冲突，建立稳定的情感契约。彼此成就，共同成长。</div>
+                </div>
+            </div>
+        </div>
+        <div class="page-indicator">3 / 14</div>
+    </div>
+</body>
+</html>

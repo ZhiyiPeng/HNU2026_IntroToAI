@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>危机处理</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .crisis-container {
+            padding: 40px 60px;
+            height: calc(100% - 60px);
+        }
+        .page-title {
+            font-size: clamp(36px, 5vw, 56px);
+            color: var(--primary);
+            text-align: center;
+            margin-bottom: 40px;
+            animation: fadeIn 0.6s ease-out;
+        }
+        .dimensions-box {
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 10px 35px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+            animation: scaleIn 0.7s ease-out 0.3s both;
+        }
+        .dimensions-box h3 {
+            font-size: clamp(24px, 3vw, 32px);
+            color: var(--primary);
+            text-align: center;
+            margin-bottom: 25px;
+        }
+        .dimension-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            margin-bottom: 20px;
+            padding: 20px;
+            background: var(--primary-light);
+            border-radius: 10px;
+            animation: fadeIn 0.6s ease-out both;
+        }
+        .dimension-item:nth-child(2) { animation-delay: 0.4s; }
+        .dimension-item:nth-child(3) { animation-delay: 0.5s; }
+        .dimension-item:nth-child(4) { animation-delay: 0.6s; }
+        .dim-icon {
+            font-size: clamp(30px, 3.5vw, 40px);
+            flex-shrink: 0;
+        }
+        .dim-content h4 {
+            font-size: clamp(20px, 2.5vw, 26px);
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+        .dim-content p {
+            font-size: clamp(15px, 1.7vw, 19px);
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+        .growth-box {
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--primary) 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            animation: fadeIn 0.7s ease-out 0.8s both;
+        }
+        .growth-box p {
+            font-size: clamp(16px, 1.8vw, 20px);
+            margin: 0;
+            line-height: 1.7;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <div class="crisis-container">
+            <h1 class="page-title">危机处理：当恋爱出现问题</h1>
+            <div class="dimensions-box">
+                <h3>判断关系是否值得挽回的三个维度</h3>
+                <div class="dimension-item">
+                    <div class="dim-icon">🚫</div>
+                    <div class="dim-content">
+                        <h4>底线</h4>
+                        <p>是否涉及原则性问题（如暴力、出轨、成瘾）</p>
+                    </div>
+                </div>
+                <div class="dimension-item">
+                    <div class="dim-icon">💪</div>
+                    <div class="dim-content">
+                        <h4>意愿</h4>
+                        <p>是否两人都愿意为关系改善而努力</p>
+                    </div>
+                </div>
+                <div class="dimension-item">
+                    <div class="dim-icon">🎯</div>
+                    <div class="dim-content">
+                        <h4>本质</h4>
+                        <p>是沟通偏差还是价值观不可调和</p>
+                    </div>
+                </div>
+            </div>
+            <div class="growth-box">
+                <p><strong>💡 分手后的成长：</strong>不要把前任妖魔化或神圣化。复盘这段关系，思考下次可以做得更好的是什么。</p>
+            </div>
+        </div>
+        <div class="page-indicator">12 / 14</div>
+    </div>
+</body>
+</html>

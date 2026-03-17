@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>结语</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .ending-container {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100%;
+      text-align: center;
+      width: 85%;
+      max-width: 1000px;
+      position: relative;
+      z-index: 1;
+    }
+    
+    .ending-title {
+      font-size: clamp(32px, 4.5vw, 64px);
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: clamp(30px, 4vw, 50px);
+    }
+    
+    .ending-quote {
+      font-size: clamp(18px, 2.2vw, 34px);
+      color: var(--white);
+      line-height: 1.7;
+      font-weight: 300;
+      margin-bottom: clamp(30px, 4vw, 50px);
+    }
+    
+    .ending-highlight {
+      color: var(--secondary);
+      font-weight: 600;
+    }
+    
+    .ending-mindset {
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: clamp(12px, 1.5vw, 24px);
+      padding: clamp(20px, 2.5vw, 40px);
+      max-width: 700px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    
+    .mindset-text {
+      font-size: clamp(14px, 1.6vw, 26px);
+      color: var(--white);
+      line-height: 1.7;
+    }
+    
+    .ending-decoration {
+      position: absolute;
+      font-size: clamp(60px, 8vw, 120px);
+      opacity: 0.1;
+    }
+    
+    .deco-1 { top: 10%; left: 5%; }
+    .deco-2 { top: 15%; right: 8%; }
+    .deco-3 { bottom: 20%; left: 10%; }
+    .deco-4 { bottom: 15%; right: 5%; }
+  </style>
+</head>
+<body>
+  <div class="slide">
+    <span class="ending-decoration deco-1">💕</span>
+    <span class="ending-decoration deco-2">💗</span>
+    <span class="ending-decoration deco-3">💖</span>
+    <span class="ending-decoration deco-4">💝</span>
+    
+    <div class="ending-container">
+      <h1 class="ending-title animate-scaleIn opacity-0">爱情是一场自我修炼</h1>
+      
+      <p class="ending-quote animate-fadeIn delay-2 opacity-0">
+        恋爱是人生的<span class="ending-highlight">"照妖镜"</span>，也是<span class="ending-highlight">"放大镜"</span>。<br>
+        它照出你的自私与软弱，<br>
+        也放大你的宽容与坚韧。
+      </p>
+      
+      <div class="ending-mindset animate-fadeIn delay-4 opacity-0">
+        <p class="mindset-text">
+          💫 永远保持爱人的能力，<br>
+          但永远不要把"被爱"作为维持自我价值的唯一来源。
+        </p>
+      </div>
+    </div>
+    
+    <div class="page-indicator">15 / 15</div>
+  </div>
+</body>
+</html>

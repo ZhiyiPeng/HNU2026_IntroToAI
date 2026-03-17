@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>建立正确的恋爱观</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .content-layout {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 40px;
+            padding: 60px;
+            height: calc(100% - 60px);
+            align-items: center;
+        }
+        .section-title {
+            font-size: clamp(36px, 5vw, 56px);
+            color: var(--primary);
+            font-weight: bold;
+            animation: slideInLeft 0.6s ease-out;
+        }
+        .content-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            animation: fadeIn 0.8s ease-out 0.3s both;
+        }
+        .key-point {
+            margin-bottom: 25px;
+            padding-left: 20px;
+            border-left: 4px solid var(--accent);
+        }
+        .key-point h3 {
+            color: var(--primary);
+            font-size: clamp(20px, 2.5vw, 28px);
+            margin-bottom: 10px;
+        }
+        .key-point p {
+            font-size: clamp(16px, 1.8vw, 22px);
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+        .highlight {
+            color: var(--accent);
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <div class="content-layout">
+            <h1 class="section-title">建立正确的恋爱观</h1>
+            <div class="content-card">
+                <div class="key-point">
+                    <h3>💭 深度剖析</h3>
+                    <p>很多人因为<span class="highlight">孤独</span>而恋爱，但这往往会导致"向外索取"。真正的恋爱是两个独立的灵魂互相吸引。</p>
+                </div>
+                <div class="key-point">
+                    <h3>❤️ 核心理念</h3>
+                    <p>恋爱不是为了<span class="highlight">"找一个人来拯救自己"</span>，而是为了与另一个人分享你已经很精彩的生活。</p>
+                </div>
+            </div>
+        </div>
+        <div class="page-indicator">2 / 14</div>
+    </div>
+</body>
+</html>

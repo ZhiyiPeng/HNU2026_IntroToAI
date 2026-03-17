@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A*与遗传算法对比</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+</head>
+<body>
+  <div class="slide">
+    <div class="slide-content">
+      <h2 class="page-title animate-slideInUp">A*算法 vs 遗传算法</h2>
+      <div style="margin-top: clamp(12px, 1.5vw, 24px);">
+        <table class="animate-scaleIn delay-1">
+          <thead>
+            <tr>
+              <th>对比维度</th>
+              <th>A*算法</th>
+              <th>遗传算法</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>搜索策略</td>
+              <td>确定性启发式搜索</td>
+              <td>随机元启发式搜索</td>
+            </tr>
+            <tr>
+              <td>最优解保证</td>
+              <td><span class="tag success">✓ 保证</span></td>
+              <td><span class="tag warning">✗ 概率收敛</span></td>
+            </tr>
+            <tr>
+              <td>时间复杂度</td>
+              <td><span class="tag">低</span></td>
+              <td><span class="tag warning">高</span></td>
+            </tr>
+            <tr>
+              <td>适用场景</td>
+              <td>寻路问题</td>
+              <td>通常不适用于寻路，更多用于机器学习与人工智能等领域</td>
+            </tr>
+          </tbody>
+        </table>
+        <div style="display: flex; justify-content: center; gap: clamp(12px, 1.5vw, 24px); margin-top: clamp(12px, 1.5vw, 24px);">
+          <button class="api-button animate-slideInLeft delay-2" onclick="fetch('http://localhost:8765/launch/ga')">
+            ▶ GA可视化
+          </button>
+          <button class="api-button animate-slideInRight delay-2" onclick="fetch('http://localhost:8765/launch/compare')">
+            ▶ 对比演示
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

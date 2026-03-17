@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>初次互动</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    .compare { display: grid; grid-template-columns: 1fr; gap: 1.2vh; }
+    .compare-row { padding: 1.2vh 1vw; border-radius: 12px; border: 1px solid rgba(255,255,255,0.14); background: rgba(0,0,0,0.14); }
+    .compare-row .label { font-weight: 900; color: var(--secondary); margin-right: 0.6em; }
+    .compare-row.good { border-color: rgba(234, 88, 12, 0.32); }
+  </style>
+</head>
+<body>
+  <div class="slide">
+    <div class="slide-header">
+      <div class="slide-title animate-slide-up">初次互动：倾听的艺术</div>
+      <div class="slide-subtitle animate-fade delay-2">用开放式问题，换来真实的分享</div>
+    </div>
+
+    <div class="content">
+      <div class="col">
+        <ul class="bullets">
+          <li class="animate-slide-left delay-1"><span class="highlight">80%</span> 倾听，<span class="highlight">20%</span> 反馈。</li>
+          <li class="animate-slide-left delay-2">反馈要具体：复述 + 共情 + 追问。</li>
+          <li class="animate-slide-left delay-3">提问要开放：从“事实”走向“动机”。</li>
+        </ul>
+      </div>
+
+      <div class="col">
+        <div class="card animate-fade delay-3">
+          <div class="card-title">示例对比</div>
+          <div class="compare">
+            <div class="compare-row good">
+              <span class="label">更好</span>你当时为什么会选择做这个行业？
+            </div>
+            <div class="compare-row">
+              <span class="label">一般</span>你做什么工作的？
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="page-indicator">8 / 16</div>
+  </div>
+</body>
+</html>

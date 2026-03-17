@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>问题描述</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+  <div class="slide">
+    <div class="slide-content">
+      <h2 class="page-title animate-slideInUp">问题描述</h2>
+      <div class="two-column" style="margin-top: clamp(12px, 1.5vw, 24px);">
+        <div class="card animate-slideInLeft delay-1" style="font-size: clamp(12px, 1.1vw, 17px); line-height: 1.8;">
+          <p style="margin-bottom: 10px;"><strong>4.</strong> 参考下方的图1（罗马尼亚地图）。应用 <strong>A*搜索算法</strong> 寻找一条从 <strong>Fagaras</strong> 到 <strong>Craiova</strong> 的路径，使用以下评估函数 $f(n)$：</p>
+          <div class="formula">$$f(n) = g(n) + h(n)$$</div>
+          <p style="margin-bottom: 10px;">其中 $h(n) = |h_{SLD}(\text{Craiova}) − h_{SLD}(n)|$，且 $h_{SLD}(n)$ 是从任意城市 $n$ 到布加勒斯特（Bucharest）的直线距离。基于 <strong>TREE-SEARCH</strong> 算法，通过展示每个节点被扩展时的一系列搜索树，来追踪并写出 A* 搜索算法的执行过程。证明 $h(n)$ 是一个可采纳的（admissible）启发式函数。</p>
+          <p style="margin-bottom: 6px;"><strong>(a)</strong> 假设启发式函数 $h$ 满足 $h(G) = 0$，其中 $G$ 是任意目标状态。请证明：如果 $h$ 是一致的（consistent），那么它必定是可采纳的（admissible）。</p>
+          <p style="margin-bottom: 6px;"><strong>(b)</strong> 请给出一个是"可采纳的"但"不是一致的"启发式函数的例子。</p>
+          <p><strong>(c)</strong> 一个启发式函数有可能做到既是"一致的"却又"不可采纳"吗？如果不可能，请证明；如果可能，请定义一个这样的启发式函数。</p>
+        </div>
+        <div class="animate-slideInRight delay-2" style="display: flex; flex-direction: column; align-items: center; justify-content: center;">
+          <img src="../images/problem.png" alt="罗马尼亚地图" style="max-width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.4);">
+          <p style="font-size: clamp(11px, 1.1vw, 17px); color: var(--text-secondary); margin-top: clamp(8px, 1vw, 16px);">图1：罗马尼亚地图</p>
+        </div>
+      </div>
+    </div>
+    <script>
+      document.addEventListener("DOMContentLoaded", function() {
+        renderMathInElement(document.body, {
+          delimiters: [
+            {left: '$$', right: '$$', display: true},
+            {left: '$', right: '$', display: false}
+          ]
+        });
+      });
+    </script>
+  </div>
+</body>
+</html>

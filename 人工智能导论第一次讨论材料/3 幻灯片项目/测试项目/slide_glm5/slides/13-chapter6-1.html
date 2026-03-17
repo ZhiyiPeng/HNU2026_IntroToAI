@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>危机处理</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .crisis-container {
+      width: 90%;
+      max-width: 1100px;
+    }
+    
+    .crisis-header {
+      text-align: center;
+      margin-bottom: clamp(25px, 3vw, 40px);
+    }
+    
+    .crisis-title {
+      font-size: clamp(28px, 3.5vw, 48px);
+      font-weight: 700;
+      color: var(--white);
+    }
+    
+    .crisis-subtitle {
+      font-size: clamp(14px, 1.5vw, 22px);
+      color: var(--secondary);
+      margin-top: clamp(8px, 1vw, 15px);
+    }
+    
+    .crisis-dimensions {
+      display: flex;
+      flex-direction: column;
+      gap: clamp(15px, 2vw, 30px);
+    }
+    
+    .dimension-card {
+      display: flex;
+      align-items: center;
+      gap: clamp(15px, 2vw, 30px);
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: clamp(12px, 1.5vw, 24px);
+      padding: clamp(18px, 2.5vw, 40px);
+      border-left: 4px solid var(--accent);
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+    
+    .dimension-card:hover {
+      transform: translateX(10px);
+      background: rgba(255, 255, 255, 0.15);
+    }
+    
+    .dimension-icon {
+      font-size: clamp(32px, 4vw, 60px);
+      min-width: clamp(50px, 6vw, 90px);
+      text-align: center;
+    }
+    
+    .dimension-content {
+      flex: 1;
+    }
+    
+    .dimension-title {
+      font-size: clamp(18px, 2.2vw, 32px);
+      font-weight: 700;
+      color: var(--secondary);
+      margin-bottom: clamp(8px, 1vw, 15px);
+    }
+    
+    .dimension-desc {
+      font-size: clamp(13px, 1.4vw, 22px);
+      color: rgba(255, 255, 255, 0.9);
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide">
+    <div class="crisis-container">
+      <div class="crisis-header">
+        <h1 class="crisis-title animate-fadeIn opacity-0">危机处理</h1>
+        <p class="crisis-subtitle animate-fadeIn delay-1 opacity-0">判断关系是否值得挽回</p>
+      </div>
+      
+      <div class="crisis-dimensions">
+        <div class="dimension-card animate-slideInRight delay-2 opacity-0">
+          <div class="dimension-icon">🚫</div>
+          <div class="dimension-content">
+            <h3 class="dimension-title">底线</h3>
+            <p class="dimension-desc">是否涉及原则性问题（如暴力、出轨、成瘾）</p>
+          </div>
+        </div>
+        
+        <div class="dimension-card animate-slideInRight delay-3 opacity-0">
+          <div class="dimension-icon">🤝</div>
+          <div class="dimension-content">
+            <h3 class="dimension-title">意愿</h3>
+            <p class="dimension-desc">是否两人都愿意为关系改善而努力</p>
+          </div>
+        </div>
+        
+        <div class="dimension-card animate-slideInRight delay-4 opacity-0">
+          <div class="dimension-icon">🔍</div>
+          <div class="dimension-content">
+            <h3 class="dimension-title">本质</h3>
+            <p class="dimension-desc">是沟通偏差还是价值观不可调和</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="page-indicator">13 / 15</div>
+  </div>
+</body>
+</html>

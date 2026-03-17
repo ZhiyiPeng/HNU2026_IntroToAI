@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>非暴力沟通</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .nvc-container {
+      width: 90%;
+      max-width: 1200px;
+    }
+    
+    .nvc-header {
+      text-align: center;
+      margin-bottom: clamp(20px, 2.5vw, 35px);
+    }
+    
+    .nvc-title {
+      font-size: clamp(28px, 3.5vw, 48px);
+      font-weight: 700;
+      color: var(--white);
+    }
+    
+    .nvc-formula {
+      display: flex;
+      justify-content: center;
+      gap: clamp(8px, 1vw, 15px);
+      margin-bottom: clamp(25px, 3vw, 40px);
+      flex-wrap: wrap;
+    }
+    
+    .formula-step {
+      background: linear-gradient(135deg, var(--accent) 0%, var(--accent-light) 100%);
+      color: var(--white);
+      padding: clamp(10px, 1.5vw, 20px) clamp(15px, 2vw, 30px);
+      border-radius: clamp(20px, 2.5vw, 40px);
+      font-size: clamp(14px, 1.6vw, 24px);
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: clamp(5px, 0.8vw, 12px);
+    }
+    
+    .formula-plus {
+      font-size: clamp(18px, 2vw, 30px);
+      color: var(--white);
+      opacity: 0.7;
+    }
+    
+    .nvc-compare {
+      display: flex;
+      gap: clamp(15px, 2vw, 30px);
+      margin-bottom: clamp(20px, 2.5vw, 35px);
+    }
+    
+    .compare-card {
+      flex: 1;
+      padding: clamp(15px, 2vw, 30px);
+      border-radius: clamp(10px, 1.2vw, 18px);
+    }
+    
+    .compare-wrong {
+      background: rgba(239, 68, 68, 0.2);
+      border: 2px solid rgba(239, 68, 68, 0.5);
+    }
+    
+    .compare-right {
+      background: rgba(34, 197, 94, 0.2);
+      border: 2px solid rgba(34, 197, 94, 0.5);
+    }
+    
+    .compare-label {
+      font-size: clamp(14px, 1.5vw, 22px);
+      font-weight: 600;
+      margin-bottom: clamp(10px, 1.2vw, 18px);
+      display: flex;
+      align-items: center;
+      gap: clamp(8px, 1vw, 15px);
+    }
+    
+    .compare-wrong .compare-label { color: #fca5a5; }
+    .compare-right .compare-label { color: #86efac; }
+    
+    .compare-text {
+      font-size: clamp(12px, 1.3vw, 20px);
+      color: var(--white);
+      line-height: 1.6;
+    }
+    
+    .nvc-boundary {
+      background: rgba(255, 255, 255, 0.1);
+      padding: clamp(15px, 2vw, 30px);
+      border-radius: clamp(10px, 1.2vw, 18px);
+      text-align: center;
+    }
+    
+    .boundary-text {
+      font-size: clamp(14px, 1.5vw, 24px);
+      color: var(--white);
+      line-height: 1.6;
+    }
+    
+    .boundary-highlight {
+      color: var(--secondary);
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="slide">
+    <div class="nvc-container">
+      <div class="nvc-header">
+        <h1 class="nvc-title animate-fadeIn opacity-0">非暴力沟通</h1>
+      </div>
+      
+      <div class="nvc-formula">
+        <div class="formula-step animate-slideInUp delay-1 opacity-0"><span>👁️</span>观察</div>
+        <span class="formula-plus">+</span>
+        <div class="formula-step animate-slideInUp delay-2 opacity-0"><span>💭</span>感受</div>
+        <span class="formula-plus">+</span>
+        <div class="formula-step animate-slideInUp delay-3 opacity-0"><span>🎯</span>需要</div>
+        <span class="formula-plus">+</span>
+        <div class="formula-step animate-slideInUp delay-4 opacity-0"><span>🙏</span>请求</div>
+      </div>
+      
+      <div class="nvc-compare">
+        <div class="compare-card compare-wrong animate-slideInLeft delay-5 opacity-0">
+          <div class="compare-label">❌ 错误表达</div>
+          <p class="compare-text">"你从来不回我信息，你根本不在乎我。"</p>
+        </div>
+        
+        <div class="compare-card compare-right animate-slideInRight delay-5 opacity-0">
+          <div class="compare-label">✅ 正确表达</div>
+          <p class="compare-text">"我看到你这周晚上都没有回我消息（观察），我感到有点被冷落（感受），因为我希望能多和你交流（需要），今晚我们能聊一会儿吗？（请求）"</p>
+        </div>
+      </div>
+      
+      <div class="nvc-boundary animate-fadeIn delay-6 opacity-0">
+        <p class="boundary-text">
+          💡 健康的恋爱是<span class="boundary-highlight">"两个圆圈相交"</span>，而不是"两个半圆拼成一个整圆"
+        </p>
+      </div>
+    </div>
+    <div class="page-indicator">10 / 15</div>
+  </div>
+</body>
+</html>

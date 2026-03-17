@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>证明可视化</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+  <style>
+    .pip-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 150px;
+      padding: 8px 16px;
+      background: var(--secondary);
+      color: var(--primary);
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 600;
+      z-index: 1000;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 12px rgba(6, 182, 212, 0.4);
+    }
+    .pip-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 20px rgba(6, 182, 212, 0.6);
+    }
+    .pip-container {
+      position: fixed;
+      top: 10%;
+      left: 10%;
+      width: 80%;
+      height: 80%;
+      background: var(--primary);
+      border-radius: 16px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+      z-index: 999;
+      overflow: hidden;
+      transform: translateY(-100vh);
+      opacity: 0;
+      transition: transform 0.4s ease-out, opacity 0.4s ease-out;
+    }
+    .pip-container.active {
+      transform: translateY(0);
+      opacity: 1;
+    }
+    .pip-container.closing {
+      transform: translateY(-100vh);
+      opacity: 0;
+    }
+    .pip-iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+    .pip-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 32px;
+      height: 32px;
+      background: rgba(0, 0, 0, 0.5);
+      color: white;
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 1001;
+      transition: background 0.2s;
+    }
+    .pip-close:hover {
+      background: rgba(239, 68, 68, 0.8);
+    }
+  </style>
+</head>
+<body>
+  <div class="slide">
+    <div class="slide-content">
+      <h2 class="page-title animate-slideInUp">证明过程</h2>
+      <div class="two-column" style="margin-top: clamp(6px, 0.8vw, 12px);">
+        <div class="animate-slideInLeft delay-1">
+          <div class="card">
+            <h3 style="color: var(--secondary); margin-bottom: clamp(6px, 0.8vw, 12px); font-size: clamp(15px, 1.6vw, 26px);">
+              <span class="tag success">证明①</span> $h(n)$ 是可采纳的
+            </h3>
+            <p style="font-size: clamp(12px, 1.2vw, 18px); line-height: 1.6; color: var(--text-secondary);">
+              <strong>第一步：</strong>由欧氏距离的三角不等式，对任意三点 $n$、$C$(Craiova)、$B$(Bucharest)：
+            </p>
+            <div class="formula" style="font-size: clamp(13px, 1.3vw, 20px);">$$|d(n,B) - d(C,B)| \leq d(n,C)$$</div>
+            <p style="font-size: clamp(12px, 1.2vw, 18px); line-height: 1.6; color: var(--text-secondary); margin-top: 6px;">
+              即 $h(n) \leq d_{SLD}(n, C)$（$n$ 到 $C$ 的直线距离）
+            </p>
+            <p style="font-size: clamp(12px, 1.2vw, 18px); line-height: 1.6; color: var(--text-secondary); margin-top: 6px;">
+              <strong>第二步：</strong>任意道路路径长度都不小于两点间的直线距离：
+            </p>
+            <div class="formula" style="font-size: clamp(13px, 1.3vw, 20px);">$$d_{SLD}(n, C) \leq h^*(n)$$</div>
+            <p style="font-size: clamp(12px, 1.2vw, 18px); margin-top: 6px;">
+              <strong>结论：</strong>由传递性，$h(n) \leq h^*(n)$，故 $h(n)$ <span class="highlight" style="color: var(--success);">可采纳</span>。
+            </p>
+          </div>
+        </div>
+        <div class="animate-slideInRight delay-2" style="display: flex; flex-direction: column; gap: clamp(8px, 1vw, 16px);">
+          <div class="card">
+            <h3 style="color: var(--secondary); margin-bottom: clamp(6px, 0.8vw, 12px); font-size: clamp(15px, 1.6vw, 26px);">
+              <span class="tag success">证明②</span> 一致性 ⇒ 可采纳性
+            </h3>
+            <p style="font-size: clamp(12px, 1.2vw, 18px); line-height: 1.6; color: var(--text-secondary);">
+              取从任意状态 $n$ 到目标 $G$ 的一条最优路径：$n = n_0 \to n_1 \to \cdots \to n_k = G$
+            </p>
+            <p style="font-size: clamp(12px, 1.2vw, 18px); line-height: 1.6; color: var(--text-secondary); margin-top: 4px;">
+              沿路径反复应用一致性不等式 $h(n) \leq c(n,n') + h(n')$，由于 $h(G) = 0$，故 $h(n) \leq h^*(n)$。
+            </p>
+            <p style="font-size: clamp(12px, 1.2vw, 18px); margin-top: 4px;"><span class="highlight" style="color: var(--success);">一致 ⇒ 可采纳</span></p>
+          </div>
+          <div class="card">
+            <h3 style="color: var(--secondary); margin-bottom: clamp(6px, 0.8vw, 12px); font-size: clamp(15px, 1.6vw, 26px);">
+              <span class="tag warning">证明③</span> 可采纳但不一致的反例
+            </h3>
+            <p style="font-size: clamp(12px, 1.2vw, 18px); line-height: 1.6; color: var(--text-secondary);">
+              构造简单图：S ──(2)── A ──(2)── G，定义 $h(S)=3, h(A)=0, h(G)=0$
+            </p>
+            <p style="font-size: clamp(12px, 1.2vw, 18px); line-height: 1.6; color: var(--text-secondary); margin-top: 4px;">
+              <strong>可采纳：</strong>$h(S)=3 \leq h^*(S)=4$ ✓
+              <strong style="margin-left: 12px;">不一致：</strong>$3 \leq 2+0$ ✗
+            </p>
+            <p style="font-size: clamp(12px, 1.2vw, 18px); margin-top: 4px;"><span class="highlight" style="color: var(--warning);">可采纳但不一致</span></p>
+          </div>
+          <div class="card">
+            <h3 style="color: var(--secondary); margin-bottom: clamp(6px, 0.8vw, 12px); font-size: clamp(15px, 1.6vw, 26px);">
+              <span class="tag error">证明④</span> 一致但不可采纳？
+            </h3>
+            <p style="font-size: clamp(12px, 1.2vw, 18px); line-height: 1.6;">
+              <strong style="color: var(--error);">结论：不可能</strong>（在 $h(G)=0$ 条件下）。由证明②，一致的启发式必定可采纳，矛盾。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button class="pip-btn" id="pipBtn">查看题目</button>
+    <div class="pip-container" id="pipContainer">
+      <button class="pip-close" id="pipClose">×</button>
+      <iframe class="pip-iframe" id="pipIframe" src=""></iframe>
+    </div>
+  </div>
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      renderMathInElement(document.body, {
+        delimiters: [
+          {left: '$$', right: '$$', display: true},
+          {left: '$', right: '$', display: false}
+        ]
+      });
+      var pipBtn = document.getElementById('pipBtn');
+      var pipContainer = document.getElementById('pipContainer');
+      var pipClose = document.getElementById('pipClose');
+      var pipIframe = document.getElementById('pipIframe');
+      var isOpen = false;
+      pipBtn.addEventListener('click', function() {
+        if (!isOpen) {
+          pipIframe.src = '05-problem.html';
+          pipContainer.classList.remove('closing');
+          pipContainer.classList.add('active');
+          isOpen = true;
+        } else {
+          pipContainer.classList.add('closing');
+          pipContainer.classList.remove('active');
+          setTimeout(function() {
+            pipIframe.src = '';
+          }, 400);
+          isOpen = false;
+        }
+      });
+      pipClose.addEventListener('click', function() {
+        pipContainer.classList.add('closing');
+        pipContainer.classList.remove('active');
+        setTimeout(function() {
+          pipIframe.src = '';
+        }, 400);
+        isOpen = false;
+      });
+    });
+  </script>
+</body>
+</html>

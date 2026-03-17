@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>遗传算法思维导图</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+</head>
+<body>
+  <div class="slide">
+    <div class="slide-content">
+      <h2 class="page-title animate-slideInUp">遗传算法解决寻路问题</h2>
+      <div style="display: flex; flex-direction: column; align-items: center; gap: clamp(16px, 2vw, 32px); margin-top: clamp(16px, 2vw, 32px);">
+        <div class="animate-fadeIn delay-1" style="width: clamp(550px, 70vw, 900px); padding: clamp(12px, 1.5vw, 24px); background: rgba(30, 41, 59, 0.5); border-radius: 12px;">
+          <div class="mermaid" style="display: flex; justify-content: center;">
+flowchart LR
+    A([开始]) --> B[创建初始种群]
+    B --> C[计算适应度]
+    C --> D[选择]
+    D --> E[交叉]
+    E --> F[变异]
+    F --> G{终止?}
+    G -- no --> C
+    G -- yes --> H[输出最优解]
+    H --> I([结束])
+          </div>
+        </div>
+        <div class="animate-fadeIn delay-2" style="width: clamp(550px, 70vw, 900px); background: rgba(255, 255, 255, 0.95); border-radius: 12px; padding: clamp(12px, 1.5vw, 24px); box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);">
+          <img src="../images/mindmap.png" alt="遗传算法思维导图" style="width: 100%; height: auto; display: block;">
+        </div>
+      </div>
+    </div>
+    <script>
+      mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',
+        flowchart: { rankDirection: 'LR' },
+        themeVariables: {
+          primaryColor: '#06b6d4',
+          primaryTextColor: '#f8fafc',
+          primaryBorderColor: '#06b6d4',
+          lineColor: '#06b6d4',
+          secondaryColor: '#0f172a',
+          tertiaryColor: '#1e293b'
+        }
+      });
+    </script>
+  </div>
+</body>
+</html>

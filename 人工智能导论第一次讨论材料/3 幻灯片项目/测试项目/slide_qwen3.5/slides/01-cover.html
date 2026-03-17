@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>恋爱指南 - 封面</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .cover-container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100%;
+            background: linear-gradient(135deg, var(--primary-light) 0%, var(--primary) 100%);
+            padding: 60px;
+        }
+        .main-title {
+            font-size: clamp(48px, 6vw, 96px);
+            font-weight: bold;
+            color: var(--text-primary);
+            margin-bottom: 20px;
+            animation: fadeIn 0.8s ease-out;
+        }
+        .subtitle {
+            font-size: clamp(24px, 3vw, 42px);
+            color: var(--text-secondary);
+            animation: fadeIn 0.8s ease-out 0.3s both;
+        }
+        .heart-icon {
+            font-size: clamp(40px, 5vw, 80px);
+            margin-bottom: 30px;
+            animation: scaleIn 0.6s ease-out;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <div class="cover-container">
+            <div class="heart-icon">💕</div>
+            <h1 class="main-title">恋爱指南</h1>
+            <p class="subtitle">从相遇到相守的全过程指南</p>
+        </div>
+        <div class="page-indicator">1 / 14</div>
+    </div>
+</body>
+</html>

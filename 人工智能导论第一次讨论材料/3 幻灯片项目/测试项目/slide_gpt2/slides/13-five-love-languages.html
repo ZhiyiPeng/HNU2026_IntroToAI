@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>爱的五种语言</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    .love-grid {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2vw;
+      align-items: stretch;
+    }
+
+    @media (max-width: 900px) {
+      .love-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    .love-card p { font-size: clamp(12px, 1.2vw, 18px); color: rgba(255,255,255,0.86); }
+  </style>
+</head>
+<body>
+  <div class="slide">
+    <div class="slide-header">
+      <div class="slide-title animate-slide-up">爱的五种语言</div>
+      <div class="slide-subtitle animate-fade delay-2">用对方听得懂的方式去爱</div>
+    </div>
+
+    <div class="content" style="flex-direction: column;">
+      <div class="love-grid">
+        <div class="card love-card animate-slide-up delay-1">
+          <div class="card-title">肯定的言词</div>
+          <p>赞美、鼓励、表达感谢。</p>
+        </div>
+        <div class="card love-card animate-slide-up delay-2">
+          <div class="card-title">精心的时刻</div>
+          <p>专注、没有干扰的共度时光。</p>
+        </div>
+        <div class="card love-card animate-slide-up delay-3">
+          <div class="card-title">赠送礼物</div>
+          <p>价值不在贵，在于“你记得”。</p>
+        </div>
+        <div class="card love-card animate-slide-up delay-4">
+          <div class="card-title">服务的行动</div>
+          <p>用行动减轻对方负担。</p>
+        </div>
+        <div class="card love-card animate-slide-up delay-5">
+          <div class="card-title">身体接触</div>
+          <p>牵手、拥抱等非性亲密。</p>
+        </div>
+      </div>
+
+      <div class="hintbar animate-fade delay-6">应用：找出你和伴侣的“母语”，优先用对方最能感受到的方式去爱。</div>
+    </div>
+
+    <div class="page-indicator">13 / 16</div>
+  </div>
+</body>
+</html>

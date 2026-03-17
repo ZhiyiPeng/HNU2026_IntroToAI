@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自我认知 SWOT 分析</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .swot-container {
+            padding: 40px 60px;
+            height: calc(100% - 60px);
+        }
+        .page-title {
+            font-size: clamp(36px, 5vw, 56px);
+            color: var(--primary);
+            text-align: center;
+            margin-bottom: 40px;
+            animation: fadeIn 0.6s ease-out;
+        }
+        .swot-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+        .swot-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+            animation: fadeIn 0.7s ease-out both;
+        }
+        .swot-card h3 {
+            font-size: clamp(22px, 2.5vw, 30px);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .swot-card ul {
+            list-style: none;
+            padding: 0;
+        }
+        .swot-card li {
+            font-size: clamp(15px, 1.7vw, 20px);
+            color: var(--text-secondary);
+            padding: 8px 0;
+            padding-left: 25px;
+            position: relative;
+        }
+        .swot-card li:before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+        }
+        .swot-card:nth-child(1) { animation-delay: 0.2s; border-left: 4px solid #4CAF50; }
+        .swot-card:nth-child(2) { animation-delay: 0.3s; border-left: 4px solid #f44336; }
+        .swot-card:nth-child(3) { animation-delay: 0.4s; border-left: 4px solid #2196F3; }
+        .swot-card:nth-child(4) { animation-delay: 0.5s; border-left: 4px solid #FF9800; }
+        .swot-card:nth-child(1) h3 { color: #4CAF50; }
+        .swot-card:nth-child(2) h3 { color: #f44336; }
+        .swot-card:nth-child(3) h3 { color: #2196F3; }
+        .swot-card:nth-child(4) h3 { color: #FF9800; }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <div class="swot-container">
+            <h1 class="page-title">自我认知：SWOT 分析</h1>
+            <div class="swot-grid">
+                <div class="swot-card">
+                    <h3><span>💪</span> 优势 Strengths</h3>
+                    <ul>
+                        <li>你能提供什么情绪价值？</li>
+                        <li>如：幽默、理性、支持性</li>
+                        <li>你的性格亮点是什么？</li>
+                    </ul>
+                </div>
+                <div class="swot-card">
+                    <h3><span>⚠️</span> 劣势 Weaknesses</h3>
+                    <ul>
+                        <li>哪些性格缺陷容易破坏关系？</li>
+                        <li>如：敏感多疑、回避沟通</li>
+                        <li>需要改进的方面</li>
+                    </ul>
+                </div>
+                <div class="swot-card">
+                    <h3><span>🎯</span> 机会 Opportunities</h3>
+                    <ul>
+                        <li>社交圈是否支持你遇到合适的人？</li>
+                        <li>拓展社交的可能性</li>
+                        <li>外部环境提供的机遇</li>
+                    </ul>
+                </div>
+                <div class="swot-card">
+                    <h3><span>🚧</span> 威胁 Threats</h3>
+                    <ul>
+                        <li>过去的情伤是否成为负担？</li>
+                        <li>可能影响恋爱的外部因素</li>
+                        <li>需要克服的心理障碍</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="page-indicator">4 / 14</div>
+    </div>
+</body>
+</html>
